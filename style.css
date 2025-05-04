@@ -100,7 +100,3 @@ button:first-child{
     background: #a6192e;
     color: white;
 }
-button:last-child{
-    background: white;
-    border: 1px solid black;
-}
