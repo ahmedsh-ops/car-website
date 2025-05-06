@@ -39,7 +39,7 @@ header{
   display: flex;
   align-items: center;
   justify-content: space-evenly;
-  margin: -60px auto;
+  margin: -40px auto;
   list-style: none;
 }
 
@@ -116,14 +116,7 @@ header{
       width: 85%;
       margin: 200px 50px;
   }
-  .k .links{
-      background-color: #ffffff00;
-      padding: 10px;
-      width:50%;
-      margin: auto ;
-      display: flex;
-      justify-content: space-between;
-  }
+
   /*
   .login-signup{
       background-color: #00000000;
@@ -137,6 +130,7 @@ header{
       font-size: 15px;
       font-weight: 600;
       transition: 0.3s;
+      margin-top: 10px;
   }
   
    .home:hover , .about:hover , .cars:hover , .contact:hover{
@@ -504,7 +498,7 @@ video{
 
 .text h2 {
   margin: -10px 0px 0px 0px;
-  font-size: 20px;
+  font-size: 22px;
   margin-bottom: 20px;
   font-weight: bold;
   color: white;
@@ -513,7 +507,7 @@ video{
 
 .text p {
   margin-bottom: 10px; 
-  font-size: 10px;
+  font-size: 9px;
   color:#ffffff;
 }
 
@@ -551,6 +545,11 @@ video{
     width: 90%;
     margin: 30PX auto;
     border-radius: 20px;
+  }
+  .text p {
+    margin-bottom: 10px; 
+    font-size: 9px;
+    color:#ffffff;
   }
 }
 
