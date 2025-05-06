@@ -26,9 +26,9 @@ window.onload = function() {
         
         let key = [
             {name: 'BMW', link: 'test.html'},
-            {name: 'Porsche', link: 'test.html'},
-            {name: 'Lamborghini', link: 'test.html'},
-            {name: 'Mercedes-Benz', link: 'test.html'},
+            {name: 'Porsche', link: 'porsche_web.html'},
+            {name: 'Lamborghini', link: 'index.html'},
+            {name: 'Mercedes-Benz', link: 'HTML5 _ ADLY OMAR.html'},
             {name: 'McLaren', link: 'test.html'}
         ];
         
