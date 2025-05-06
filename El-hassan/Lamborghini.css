@@ -36,10 +36,81 @@ header{
         border-bottom-width: 2px;
         border-bottom-style: solid;
       }
-      .logo{
-        width: 150px;
-        position: relative;
-        left: -50px;
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 20px auto 0px;
+        padding: 0px 30px;
+        background-color: rgba(0, 0, 0, 0);
+      }
+      
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #ffffff;
+      }
+      
+      .nav-links {
+        display: flex;
+        gap: 40px;
+      }
+      
+      .nav-links a {
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: 500;
+      }
+      
+      .login-signup {
+        display: flex;
+        gap: 15px;
+      }
+      
+      .login-signup a {
+        padding: 8px 20px;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      
+      .login-btn {
+        background-color: transparent;
+        border: 1px solid #a6192e;
+        color: #a6192e;
+        border-radius: 5px;
+        transition: 0.2s ;
+      }
+      
+      .login-btn:hover {
+        background-color: #ffffff;
+        color: #a6192e;
+      }
+      
+      .signup-btn {
+        background-color: #a6192e;
+        border: none;
+        color: #ffffff;
+        border-radius: 5px;
+        transition: 0.3s ;
+      }
+      
+      .signup-btn:hover {
+        background-color: #ffffff;
+        color: #a6192e;
+      }
+      
+      .home , .about , .cars , .contact{
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 600;
+      transition: 0.3s;
+      }
+      
+      .home:hover , .about:hover , .cars:hover , .contact:hover{
+       color: #a6192e;
+       text-decoration: underline;
       }
       .cover{
         background-image: url(cover.jpg);
