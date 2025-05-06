@@ -584,82 +584,59 @@ header{
     z-index: 999; 
 }
 
-.back-to-top:hover {
+.theme:hover {
     background-color: #000000;
     color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
     border: 2px solid #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
 }
 
-.footer {
-    background-color: #ffffff;
-    color: #000000;
-    padding: 40px 30px;
-    font-family: Arial, sans-serif; 
-    border-radius: 50px 50px 0px 0px;
-  }
-  
-  .footer-container {
-    display: flex;
-    flex-wrap: wrap; 
-    justify-content: space-between; 
-  }
-  
-  .car {
-    flex: 1;
-    min-width: 200px;
-    margin-bottom: 20px;
-  }
-  
-  .car h3 {
-    color: #000000;
-    font-size: 18px;
-    margin-bottom: 15px;
-  }
-  
-  .car ul {
-    list-style: none;
-    padding: 0;
-  }
-  
-  .car li {
-    margin-bottom: 10px;
-  }
-  
-  .car li a {
-    color: #333333;
-    text-decoration: none;
-    font-size: 14px;
-  }
-  
-  .car li a:hover {
-    color: #000000;
-    text-decoration: underline #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-  }
-  
-  .social-icons a {
-    margin-right: 10px;
-    color: #030303;
-  }
-  
-  .social-icons i {
-    margin-right: 10px;
-    color: #333333;
-  }
-  .social-icons i:hover {
-    color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-  }
-  .footer-bottom {
-    text-align: center;
-    padding-top: 20px;
-    font-size: 14px;
-    color: #414141;
-  }
+.footer{
+  background-color: #fffbfb;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo2 {
+font-size: 24px;
+font-weight: bold;
+color: #000000;
+margin: 40px 0px;
+height: 60px;
+
+}
+
+.bar{
+margin: 0px 0px 30px;
+
+}
+.bar a{
+  color: #000000;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  width: 100%;
+  padding: 40px;
+}
+
+
+.social-icons a {
+  margin-right: 10px;
+  color: #030303;
+}
+
+.social-icons i {
+  margin-right: 20px;
+  color: #dad8d8;
+}
+.social-icons i:hover {
+  color: #3D5A80;
+}
+
 
 .copyright{
-    color: #313131;
-    font-size: 14px;
-    margin-top: 20px;
-    text-align: center;
-    padding: 10px 0;
-    background-color: #ffffff00;
+  color: #000000a2;
+  font-size: 17px;
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px 0;
 }

@@ -593,51 +593,34 @@ video{
 }
 
 
-.footer {
+.footer{
   background-color: #000000;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo2 {
+font-size: 24px;
+font-weight: bold;
+color: #ffffff;
+margin: 40px 0px;
+height: 60px;
+
+}
+
+.bar{
+margin: 0px 0px 30px;
+
+}
+.bar a{
   color: #ffffff;
-  padding: 40px 30px;
-  font-family: Arial, sans-serif; 
-  border-radius: 50px 50px 0px 0px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  width: 100%;
+  padding: 40px;
 }
 
-.footer-container {
-  display: flex;
-  flex-wrap: wrap; 
-  justify-content: space-between; 
-}
-
-.car {
-  flex: 1;
-  min-width: 200px;
-  margin-bottom: 20px;
-}
-
-.car h3 {
-  color: #fff;
-  font-size: 18px;
-  margin-bottom: 15px;
-}
-
-.car ul {
-  list-style: none;
-  padding: 0;
-}
-
-.car li {
-  margin-bottom: 10px;
-}
-
-.car li a {
-  color: #ccc;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.car li a:hover {
-  color: #fff;
-  text-decoration: underline #9e1b1b;
-}
 
 .social-icons a {
   margin-right: 10px;
@@ -645,22 +628,17 @@ video{
 }
 
 .social-icons i {
-  margin-right: 10px;
-  color: #cccccc;
+  margin-right: 20px;
+  color: #dad8d8;
 }
 .social-icons i:hover {
   color: #9e1b1b;
 }
-.footer-bottom {
-  text-align: center;
-  padding-top: 20px;
-  font-size: 14px;
-  color: #bebebe;
-}
+
 
 .copyright{
   color: #cecece;
-  font-size: 14px;
+  font-size: 17px;
   margin-top: 20px;
   text-align: center;
   padding: 10px 0;
