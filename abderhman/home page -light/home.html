@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vantoro/bmw</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <button onclick="scrollToTop()" id="scrollBtn" title="Go to top">↑</button>
+<script>
+  // Show button after scrolling
+  window.onscroll = function() {
+    const btn = document.getElementById("scrollBtn");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+<div id="back">
+  <header>
+    <a href="home.html">
+    <img id="logo" src="white logo.png" alt="logo">
+    </a>
+    <nav>
+    <strong> 
+      <div class="dropdown-container">
+        <button class="dropdown-button">Car </button>
+        <div class="dropdown-content">
+          <a href="m-series.html">m-series</a>
+          <a href="i-series.html">i-series</a>
+          <a href="x-series.html">x-series</a>
+        </div>
+      </div>
+      <a href="#about">about</a>
+      <a href="#contact">contact</a>
+      <a class="X" href="https://en.wikipedia.org/wiki/BMW"target="_blank">more about bmw</a>
+    </strong>
+    </nav>
+  </header>
+  
+    <div class="hero">
+        <h1>the ultimate driving machine</h1>
+    </div>
+  <div class="models">
+    <div class="model-card">
+      <a href="i-series.html">
+        <img src="i-series.png" alt="i-series">
+          <div class="info">
+            <h3>i-series</h3>
+          </div>
+      </a> 
+    </div>  
+    <div class="model-card">
+      <a href="m-series.html">
+        <img src="m-series.png" alt="m-series">
+          <div class="info">
+              <h3>m-series</h3>
+          </div>
+      </a>
+    </div>
+    <div  id="X" class="model-card">
+      <a  href="x-series.html">
+        <img  src="x.png" alt="x-series">
+        <div class="info">     
+          <h3>x-series</h3>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+  <section id="about">
+    <h2>About BMW</h2>
+    <p>BMW is a German luxury vehicle manufacturer known for its performance, design, and engineering excellence. With a legacy of innovation and sporty elegance, BMW continues to lead in both electric and performance-driven automotive technology.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: Vantoro@gmail.com | Phone: +1 234 567 8900</p>
+    <p>Visit us: 123 Auto Drive, cairo,EGYPT</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Vantoro. All rights reserved.</p>
+  </footer>
+</body>
+</html>
