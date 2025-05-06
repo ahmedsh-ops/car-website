@@ -6,98 +6,135 @@
     text-decoration: none;
     scroll-behavior: smooth;
 }
+
+
 body{
-    
     line-height: 1.2;
     background-color:#ffffff ;
     font-family: Arial, sans-serif;
 }
 header{
-    top: 0;
-    left: 0;
-    right: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
 }
-
+/*
 .logo{
-    width: 15%;
-    height: 60px;
-    transform: translate( 0px, 30px);
-}
 
-.k {
-    height: 50px;
+  font-size: 35px;
+  font-weight: bold ;
+  margin: 0px 0px;
+  color: #d4d4d4;
+  height: 60px;
+    transform: translate( 0px, 0px);
+}*/
+
+.container{
+    background-color: #00000000;
+    height: 960px;
+  }
+
+  nav {
     display: flex;
-    padding: 10px;
+    justify-content: space-between;
     align-items: center;
-    justify-content: space-evenly;
-    margin: -30px 0px 0px  15%;
-    list-style: none;
+    margin: 20px auto 0px;
+    padding: 0px 30px;
+    background-color: rgba(0, 0, 0, 0);
+}
+.V{
+    font-size: 35px;
+    font-weight: bold ;
+    margin: 0px 0px;
+    color: #490000;
+    height: 60px;
 }
 
-.k .links{
-    padding: 10px;
-    width:20%;
-    margin: auto ;
-    display: flex;
-    justify-content: space-between;
-}
-
-.login-signup{
-    display: flex;
-    justify-content: space-between;
-    width: 270px;  
-    margin: 10px 0px 10px;  
-}
-
-
- .home , .about , .cars , .contact{
+.logo {
+    font-size: 24px;
+    font-weight: bold;
     color: #000000;
-    font-size: 20px;
-    font-weight: 600;
-    transition: 0.1s;
 }
-.home:hover , .about:hover , .cars:hover , .contact:hover{
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+}
+
+.login-signup {
+    display: flex;
+    gap: 15px;
+}
+
+.login-signup a {
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn {
+    background-color: transparent;
+    border: 1px solid #3D5A80;
+    color: #3D5A80;
+    border-radius: 5px;
+    transition: 0.2s ;
+}
+
+.login-btn:hover {
+    background-color: #000000a1;
     color: #3D5A80;
 }
-.login{
-    color: #000000;
-    font-size: 20px;
-    font-weight: 600;
-    transition:  0.5s;
-    margin: 10px 10px 10px 0px;
-    padding: 10px 20px;
-    border: 1px solid #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-    border-radius: 10px;
+
+.signup-btn {
+    background-color: #3D5A80;
+    border: none;
+    color: #ffffff;
+    border-radius: 5px;
+    transition: 0.3s ;
 }
-.login:hover{
-    background:#000000;
-    color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
+
+.signup-btn:hover {
+    background-color: #000000;
+    color: #3D5A80;
 }
-.signup{
-    background-color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-    color: #000000;
-    font-size: 20px;
-    font-weight: 600;
-    padding: 10px 20px;
-    border-radius: 10px;
-     margin: 10px 0px 10px 10px;
-    transition: 0.5s ;
+
+.home , .about , .cars , .contact{
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
 }
-.signup:hover{
-    background:#000000b2;
-    color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-    font-size: 20px;
-    font-weight: 600;
-    border-radius: 10px;
+
+.home:hover , .about:hover , .cars:hover , .contact:hover{
+   color: #3D5A80;
+   text-decoration: underline;
+}
+
+.login-signup2{
+   display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.login-signup2 a {
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
 
 @media  (max-width: 1000px) {
-    header{
-        top: 0;
-        left: 0;
-        right: 0;
-    }
+    
     .logo{
         width: 15%;
         height: 40px;
@@ -105,134 +142,62 @@ header{
     }
     .b{
         width: 85%;
-        font-size: 10px;
         margin: 200px 50px;
     }
     .k .links{
-        background-color: #00000000;
+        background-color: #ffffff00;
         padding: 10px;
-        width:50%;
+
         margin: auto ;
         display: flex;
         justify-content: space-between;
     }
     
-    .k .login-signup{
-        background-color: #ffffff00;
-        display: flex;
-        justify-content: space-between;
-    }
-    .home{
+    .home , .about , .cars , .contact{
         color: #ffffff;
-        font-size: 15px;
+        font-size: 20px;
         font-weight: 600;
         transition: 0.3s;
     }
     
-     .home:hover{
-        color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
+     .home:hover , .about:hover , .cars:hover , .contact:hover{
+        color: #3D5A80;
         text-decoration: underline;
     }
     
-     .about{
-        color: #ffffff;
-        font-size: 15px;
-        font-weight: 600;
-        transition:  0.3s ;
-    }
-    
-    .about:hover{
-        color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-        text-decoration: underline;
-    }
-    
-     .cars{
-        color: #ffffff;
-        font-size: 15px;
-        font-weight: 600;
-        transition:  0.3s ;
-    
-    }
-    
-     .cars:hover{
-        color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-        text-decoration: underline;
-    }
-    
-     .contact{
-        color: #ffffff;
-        font-size: 15px;
-        font-weight: 600;
-        transition:  0.3s ;
-    }
-    
-    .contact:hover{
-        color:#3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-        text-decoration: underline ;
-        
-    }
-    
-    .login{
-        color: #000000;
-        font-size: 15px;
-        font-weight: 600;
-        transition:  0.5s;
-        margin: 10px 10px 10px 0px;
-        padding: 4px 8px;
-        border: 1px solid #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-        border-radius: 5px;
-    }
-    .login:hover{
-        background:#000000;
-        color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-    }
-    .signup{
-        background-color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-        color: #000000;
-        font-size: 15px;
-        font-weight: 600;
-        padding: 4px 8px;
-        border-radius: 5px;
-        margin: 10px 0px 10px 10px;
-        transition: 0.5s ;
-    }
-    .signup:hover{
-        background:#000000;
-        color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
-        font-size: 15px;
-        font-weight: 600;
-        border-radius: 5px;
-    }
+
+
     .b .A{ 
-        color: #ffffff;
+        color: #000000;
         width: 80%;
         font-size: 20px;
     }
     
     .b .A .span{
-        color: #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
+        color: #3D5A80;
         display: block;
         font-size: 30px;
     }
     
     
     .b .P{
-        color: #0a0a0a;
+        color: #f5f3f3;
         width: 30%;
-        display: flex;
-        font-size: 7px;
+        font-size: 2px;
     }
 
     .search{
-        width: 300px;
-        height: 35px;
+        width: 150px;
+        height: 15px;
         background-color: #ffffff59;
-        border: 1px solid  #3D5A80;
+        border: 1px solid #3D5A80;
         margin:80px auto 0;
         border-radius:15px;
     }
     .box{
         display: flex;
+        width: 100%;
+        justify-content: space-between;
         align-items: center;
         padding: 5px 10px;
     }
@@ -240,11 +205,11 @@ header{
     .search input{
         background: transparent;
         flex: 1;
-        height: 22px;
+        height: 11px;
         border: 0;
         outline: 0;
         padding: 0px 0px;
-        font-size: 20px;
+        font-size: 10px;
         color: #000000;
     }
     
@@ -255,9 +220,9 @@ header{
     }
     
     .search button .fa-solid{
-        width: 25px;
+        width: 13px;
         color: #000000;
-        font-size: 20px;
+        font-size: 10px;
         cursor: pointer;
     }
     ::placeholder{
@@ -265,17 +230,16 @@ header{
     }
     
     .re-box{
-        color: #000000;
-        width: 300px;
+        width: 150px;
         background-color: #ffffff;
         margin: 0px auto 0;
         border-radius: 0px 0px 15px 15px;
     }
     
     .re-box ul{
-        border-top: 1px solid  #3D5A80;
+        border-top: 1px solid #3D5A80;
         padding: 15px 10px;
-        z-index: 999;
+        z-index: 999
     }
     
     .re-box ul li{
@@ -285,9 +249,11 @@ header{
         cursor: pointer;
     }
     .re-box ul li:hover{
-        background-color:  #3D5A80;
+        background-color: #3D5A80;
         color: #ffffff;
     }
+
+
 }
 
 @media (max-width: 500px) {
@@ -300,58 +266,23 @@ header{
         justify-content: space-between;
     }
 
-    .home{
+   
+
+    .home , .about , .cars , .contact{
         color: #ffffff;
         font-size: 10px;
         font-weight: 600;
         transition: 0.3s;
     }
     
-     .home:hover{
+     .home:hover , .about:hover , .cars:hover , .contact:hover{
         color: #3D5A80;
         text-decoration: underline;
     }
-    
-     .about{
-        color: #ffffff;
-        font-size: 10px;
-        font-weight: 600;
-        transition:  0.3s ;
-    }
-    
-    .about:hover{
-        color: #3D5A80;
-        text-decoration: underline;
-    }
-    
-     .cars{
-        color: #ffffff;
-        font-size: 10px;
-        font-weight: 600;
-        transition:  0.3s ;
-    
-    }
-    
-     .cars:hover{
-        color: #3D5A80;
-        text-decoration: underline;
-    }
-    
-     .contact{
-        color: #ffffff;
-        font-size: 10px;
-        font-weight: 600;
-        transition:  0.3s ;
-    }
-    
-    .contact:hover{
-        color:#3D5A80;
-        text-decoration: underline ;
-        
-    }
+       
     
     .login{
-        color: #000000;
+        color: #ffffff;
         font-size: 8px;
         font-weight: 600;
         transition:  0.5s;
@@ -362,21 +293,21 @@ header{
         border-radius: 5px;
     }
     .login:hover{
-        background:#000000;
+        background:#ffffff;
         color: #3D5A80;
     }
     .signup{
         background-color: #3D5A80;
-        color: #000000;
+        color: #ffffff;
         font-size: 10px;
         font-weight: 600;
-        padding: 5px 4px;
+        padding: 4px 8px;
         border-radius: 5px;
         margin: 10px 0px 10px 10px;
         transition: 0.5s ;
     }
     .signup:hover{
-        background:#000000;
+        background:#ffffff;
         color: #3D5A80;
         font-size: 10px;
         font-weight: 600;
@@ -387,26 +318,26 @@ header{
 
 
 .b{
-    z-index: -1;
-    margin:  200px 0px 0px 100px;
+    z-index: 1;
+    margin:  150px 0px 0px 0px;
 }
 
 .b .A{ 
-    color: #000000;
+    color: #b8b8b8;
     width: 80%;
     font-size: 40px;
 }
 
 .b .A .span{
-    color:  #3D5A80;
+    color: #3D5A80;
     display: block;
-    font-size: 60px;
+    font-size: 70px;
 }
 
 
 .b .P{
-    color: #f5f3f3;
-    width: 60%;
+    color:#ffffff;
+    width: 70%;
     display: flex;
     align-items: center;
     justify-content: flex-start;
@@ -414,11 +345,11 @@ header{
 }
 
 .search{
-    width: 300px;
+    width: 400px;
     height: 35px;
-    background-color: #ffffff59;
-    border: 1px solid  #3D5A80;
-    margin:80px auto 0;
+    background-color: #00000046;
+    border: 1px solid #3D5A80;
+    margin:180px auto 0;
     border-radius:15px;
 }
 .box{
@@ -435,7 +366,7 @@ header{
     outline: 0;
     padding: 0px 0px;
     font-size: 20px;
-    color: #000000;
+    color: #ffffff;
 }
 
 .search button{
@@ -446,7 +377,7 @@ header{
 
 .search button .fa-solid{
     width: 25px;
-    color: #000000;
+    color: #ffffff;
     font-size: 20px;
     cursor: pointer;
 }
@@ -455,15 +386,14 @@ header{
 }
 
 .re-box{
-    color: #000000;
-    width: 300px;
+    width: 400px;
     background-color: #ffffff;
     margin: 0px auto 0;
     border-radius: 0px 0px 15px 15px;
 }
 
 .re-box ul{
-    border-top: 1px solid  #3D5A80;
+    border-top: 1px solid #3D5A80;
     padding: 15px 10px;
     z-index: 999;
 }
@@ -475,9 +405,10 @@ header{
     cursor: pointer;
 }
 .re-box ul li:hover{
-    background-color:  #3D5A80;
+    background-color: #3D5A80;
     color: #ffffff;
 }
+
 
 .my-section { 
     background-image: url("https://cas.volvocars.com/image/dynamic/MY24_2317/539/exterior-v3/RB/73400/R78000/R190/FN01/TC06/_/_/_/JT02/GR08/T101/TJ02/NP02/TM04/_/CB04/EV05/JB0A/T221/LF05/VP09/FH01/_/_/_/default.jpg?market=eg&client=pdps&angle=106&w=1920&imdensity=1");
@@ -486,14 +417,56 @@ header{
     width: 100%;
     height: 960px;
     position: relative;
-    border-radius: 0px 0px 50px 50px;
+  }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-color: #3D5A80 ;
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+  }
+  
+  .content h2 {
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    color: white;
+    border: 1px solid white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: white;
+    color: black;
   }
 
   .h{
     color: #000000;
     font-size:70px;
     font-weight: bold;
-    border: 1px solid #3D5A80; /* تغيير من الأحمر الخمري إلى الأزرق الفيوردي */
+    border: 1px solid #3D5A80;
     border-radius:50px;
     padding: 40px 30px;
   }
@@ -505,7 +478,7 @@ header{
  }
 
  .p{
-    color: #0a0a0a;
+    color: #000000;
     font-size: 20px;
  }
 
