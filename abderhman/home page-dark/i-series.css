@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+a{
+  text-decoration-line: none ;
+  color: #ffffff;
+}
+
+a:hover{
+color: #9e1b1b;
+}
+
+#hero{
+  color: white;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+body {
+  background-color:black;
+  color: #333;
+}
+
+header {
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-button {
+ background: none;
+  color: white;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+ 
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:#9e1b1b6c;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: rgb(255, 255, 255);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+  color: #9e1b1b;
+}
+
+.dropdown-container:hover .dropdown-content {
+  display: block;
+}
+
+strong :hover{
+  color:#9e1b1b;
+}
+
+header img{
+  height: 50px;
+}
+
+#back{
+  background: url(i4n-01-stage-hd-ezgif.com-video-to-gif-converter.gif) no-repeat center center/cover;
+  height: 550px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+#i7-swap {
+  transition: opacity 0.3s ease;
+}
+
+#i7-swap:hover {
+  content: url(i7b.jpg);
+}
+
+.model-card,img{
+  display: inline;
+}
+
+.car-info{
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.model-card {
+  display: grid;
+  text-align: center;
+  grid-template-columns: 1fr 1fr;
+  height: 300;
+  margin: 30px;
+  background-color: #4e4e4e;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  color: #ffffff;
+
+}
+
+.model-card:hover {
+  transform: translateY(-10px);
+  
+}
+
+.model-card img {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.buy{
+  width: fit-content;
+  margin: auto;
+  padding: 10px;
+  border-style: solid ;
+  border-width: 1.5px;
+  border-color: #9e1b1b;
+  font-weight: bold;
+}
+
+.buy:hover{
+  background-color: #ffffff;
+  color: #9e1b1b;
+  
+}
+
+#contact, footer {
+  padding: 40px;
+  background-color: #4e4e4e;
+  color: #ffffff;
+  margin-top: 20px;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  font-size: 0.9rem;
+}
+  
