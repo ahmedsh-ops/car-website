@@ -92,10 +92,11 @@ transition: 0.3s;
  text-decoration: underline;
 }
 
-h1{
-  color: #9e1b1b;
+h2{
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
   text-align: center;
-  font-size: 40px;
   margin-bottom: -20px;
 }
 .container {
