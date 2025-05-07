@@ -18,41 +18,58 @@ window.onload = function() {
 };     
 
 
+let key = [
+    {name: 'BMW', link: '/abderhman/home page-dark/home.html'},
+    {name: 'Porsche', link: '/Amr_Adel/porsche_web.html'},
+    {name: 'Lamborghini', link: '/El-hassan/Lamborghini.html'},
+    {name: 'Mercedes-Benz', link: '/HTML5 _ ADLY OMAR.html'},
+    {name: 'McLaren', link: 'test.html'}
+];
 
+const reBox = document.querySelector(".re-box");
+const reInput = document.getElementById("search-input");
 
-
-
-
-        
-        let key = [
-            {name: 'BMW', link: '/abderhman/home page-dark/home.html'},
-            {name: 'Porsche', link: '/Amr_Adel/porsche_web.html'},
-            {name: 'Lamborghini', link: '/El-hassan/Lamborghini.html'},
-            {name: 'Mercedes-Benz', link: '/HTML5 _ ADLY OMAR.html'},
-            {name: 'McLaren', link: 'test.html'}
-        ];
-        
-        const reBox = document.querySelector(".re-box");
-        const reInput = document.getElementById("search-input");
-        
-        reInput.addEventListener('input', function() {
-            let input = this.value.trim();
-            let result = [];
-            
-            if(input.length) {
-                result = key.filter((car) => {
-                    return car.name.toLowerCase().includes(input.toLowerCase());
-                });
-            }
-            
-            display(result);
+reInput.addEventListener('input', function() {
+    let input = this.value.trim();
+    let result = [];
+    
+    if(input.length) {
+        result = key.filter((car) => {
+            return car.name.toLowerCase().includes(input.toLowerCase());
         });
+    }
+    
+    display(result);
+});
+
+function display(result) {
+    const content = result.map((car) => {
+        return `<li><a href="${car.link}">${car.name}</a></li>`;
+    }).join('');
+    
+    reBox.innerHTML = content ? `<ul>${content}</ul>` : '';
+}
+
+
+window.onload = function () {
+    const el = document.getElementById("welcome");
+    el.style.opacity = 1;
+    el.style.transform = "translateX(0)";
+  };
+
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  });
+
+  const boxes = document.querySelectorAll('.box');
+  boxes.forEach(box => {
+    observer.observe(box);
+  });
+
         
-        function display(result) {
-            const content = result.map((car) => {
-                return `<li><a href="${car.link}">${car.name}</a></li>`;
-            }).join('');
-            
-            reBox.innerHTML = content ? `<ul>${content}</ul>` : '';
-        }
 

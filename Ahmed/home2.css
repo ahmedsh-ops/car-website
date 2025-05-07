@@ -44,11 +44,13 @@ header{
     background-color: rgba(0, 0, 0, 0);
 }
 .V{
-    font-size: 35px;
-    font-weight: bold ;
-    margin: 0px 0px;
-    color: #490000;
-    height: 60px;
+  color:rgb(0, 0, 0); 
+  font-size: 30px; 
+  padding: 5px; 
+  width: 100px; 
+  height: 50px; 
+  background-color: #3D5A80;
+  border-radius: 25px;
 }
 
 .logo {
@@ -131,6 +133,12 @@ header{
   font-size: 18px;
   font-weight: bold;
   cursor: pointer;
+}
+
+.welcome{
+  opacity: 0;
+  transform: translateX(70px);
+  transition:  1s ;
 }
 
 
@@ -418,6 +426,17 @@ header{
     width: 100%;
     height: 960px;
     position: relative;
+  }
+
+  .box {
+    opacity: 0;
+    transform: translateY(80px);
+    transition:  1s ;
+  }
+  
+  .box.show {
+    opacity: 1;
+    transform: translateY(0);
   }
 
   .hero {
