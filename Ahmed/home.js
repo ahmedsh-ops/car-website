@@ -42,13 +42,13 @@ reInput.addEventListener('input', function() {
     display(result);
 });
 
-function display(result) {
-    const content = result.map((car) => {
-        return `<li><a href="${car.link}">${car.name}</a></li>`;
-    }).join('');
-    
-    reBox.innerHTML = content ? `<ul>${content}</ul>` : '';
-}
+window.onload = function() {
+    const savedTheme = localStorage.getItem('currentTheme');
+    if (savedTheme) {
+        document.getElementById('theme-style').href = savedTheme;
+        isTheme1 = (savedTheme === 'home1.css');
+    }
+};  
 
 
 window.onload = function () {
