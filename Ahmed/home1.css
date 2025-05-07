@@ -10,7 +10,9 @@
 
 body{
   line-height: 1.2;
-  background-color:#000000 ;
+  background-image: url("https://www.composites.archi/images/under_explore_materials.jpg");
+  background-size: cover;
+  background-position: center;
   font-family: Arial, sans-serif;
 }
 header{
