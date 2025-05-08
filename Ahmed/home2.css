@@ -135,10 +135,15 @@ header{
   cursor: pointer;
 }
 
-.welcome{
+.welcome {
   opacity: 0;
-  transform: translateX(70px);
-  transition:  1s ;
+  transform: translateX(-150px);
+  transition:  1.5s ;
+}
+
+.welcome.show-car {
+  opacity: 1;
+  transform: translateX(0);
 }
 
 
@@ -361,7 +366,7 @@ header{
     margin:180px auto 0;
     border-radius:15px;
 }
-.box{
+.boxx{
     display: flex;
     align-items: center;
     padding: 5px 10px;
@@ -430,7 +435,7 @@ header{
 
   .box {
     opacity: 0;
-    transform: translateY(80px);
+    transform: translateY(100px);
     transition:  1s ;
   }
   

@@ -41,21 +41,29 @@ reInput.addEventListener('input', function() {
     
     display(result);
 });
+function display(result) {
+    const content = result.map((car) => {
+        return `<li><a href="${car.link}">${car.name}</a></li>`;
+    }).join('');
+    
+    reBox.innerHTML = content ? `<ul>${content}</ul>` : '';
+}
 
-window.onload = function() {
-    const savedTheme = localStorage.getItem('currentTheme');
-    if (savedTheme) {
-        document.getElementById('theme-style').href = savedTheme;
-        isTheme1 = (savedTheme === 'home1.css');
-    }
-};  
 
 
-window.onload = function () {
-    const el = document.getElementById("welcome");
-    el.style.opacity = 1;
-    el.style.transform = "translateX(0)";
-  };
+
+const observerr = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show-car");
+      }
+    });
+  });
+
+  const cars = document.querySelectorAll('.welcome');
+  cars.forEach(car => {
+    observerr.observe(car);
+  });
 
 
   const observer = new IntersectionObserver((entries) => {

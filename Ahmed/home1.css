@@ -137,37 +137,47 @@ font-weight: bold;
 cursor: pointer;
 }
 
-.welcome{
+.welcome {
   opacity: 0;
-  transform: translateX(70px);
-  transition:  1s ;
+  transform: translateX(-150px);
+  transition:  1.5s ;
 }
 
+.welcome.show-car {
+  opacity: 1;
+  transform: translateX(0);
+}
 
 @media  (max-width: 1000px) {
   
   .logo{
       width: 15%;
       height: 40px;
-      transform: translate( 0px, 30px);
+
   }
   .b{
       width: 85%;
       margin: 200px 50px;
   }
-  .k .links{
+  .nav-links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 300;
+  }
+  .login-signup{
       background-color: #ffffff00;
-      padding: 10px;
 
-      margin: auto ;
-      display: flex;
-      justify-content: space-between;
   }
   
   .home , .about , .cars , .contact{
       color: #ffffff;
-      font-size: 20px;
-      font-weight: 600;
+      font-size: 15px;
+      font-weight: 500;
       transition: 0.3s;
   }
   
@@ -205,7 +215,7 @@ cursor: pointer;
       margin:80px auto 0;
       border-radius:15px;
   }
-  .box{
+  .boxx{
       display: flex;
       width: 100%;
       justify-content: space-between;
@@ -361,7 +371,7 @@ cursor: pointer;
   margin:180px auto 0;
   border-radius:15px;
 }
-.box{
+.boxx{
   display: flex;
   align-items: center;
   padding: 5px 10px;
@@ -429,9 +439,10 @@ cursor: pointer;
   position: relative; 
 }
 
+
 .box {
   opacity: 0;
-  transform: translateY(80px);
+  transform: translateY(120px);
   transition:  1s ;
 }
 
