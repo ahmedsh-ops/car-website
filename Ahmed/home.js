@@ -5,8 +5,6 @@ window.addEventListener('load', function () {
   }, 4000);
 });
 
-
-
 let isTheme1 = true;
 function toggleTheme() {
     if (isTheme1) {
