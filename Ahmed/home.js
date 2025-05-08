@@ -1,3 +1,12 @@
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    document.getElementById('loading').style.display = 'none';
+    document.getElementById('main-content').style.display = 'block';
+  }, 5000);
+});
+
+
+
 let isTheme1 = true;
 function toggleTheme() {
     if (isTheme1) {
