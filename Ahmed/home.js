@@ -1,4 +1,4 @@
-let isTheme1 = true; // متغير لتتبع الثيم الحالي
+let isTheme1 = true;
 function toggleTheme() {
     if (isTheme1) {
         document.getElementById('theme-style').href = "home2.css";
