@@ -189,22 +189,6 @@ transition: 0.3s;
 }
 
 /* ================= FOOTER ================= */
-/* footer {
-  text-align: center;
-  padding: 20px;
-  color: #bebebe;
-}
-
-footer a {
-  color: #bebebe;
-  margin: 0 10px;
-  text-decoration: none;
-  transition: 0.3s;
-}
-
-footer a:hover {
-  color: #9e1b1b;
-} */
 footer {
   display: flex;
   justify-content: space-between;
