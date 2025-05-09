@@ -101,6 +101,12 @@ transition: 0.3s;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
+.welcome{
+  opacity: 0;
+  transform: translateX(30px);
+  transition:  1s ;
+}
+
 h1 {
   text-align: center;
   margin-bottom: -20px;
@@ -181,4 +187,56 @@ input {
   color: #000000;
   text-decoration: none;
   font-weight: 500;
+}
+
+.footer{
+  background-color: #000000;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo2 {
+font-size: 24px;
+font-weight: bold;
+color: #ffffff;
+margin: 40px 0px;
+height: 60px;
+
+}
+
+.bar{
+margin: 0px 0px 30px;
+
+}
+.bar a{
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  width: 100%;
+  padding: 40px;
+}
+
+
+.social-icons a {
+  margin-right: 10px;
+  color: #ffffff;
+}
+
+.social-icons i {
+  margin-right: 20px;
+  color: #dad8d8;
+}
+.social-icons i:hover {
+  color: #9e1b1b;
+}
+
+
+.copyright{
+  color: #cecece;
+  font-size: 17px;
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #00000000;
 }
