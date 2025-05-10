@@ -16,6 +16,7 @@ function toggleTheme() {
 
     localStorage.setItem('currentTheme', isTheme1 ? 'home1.css' : 'home2.css');
 }
+
 window.onload = function() {
     const savedTheme = localStorage.getItem('currentTheme');
     if (savedTheme) {
