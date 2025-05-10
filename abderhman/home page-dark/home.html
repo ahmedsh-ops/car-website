@@ -24,25 +24,43 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 </script>
+<a href="E:\abderhman\Uni\year 1\second term\Internet Technologies\web project\abderhman\home page -light\home.html">
+<button id="myButton"><img src="dark-theme-icon-2048x2048-ymrfkxsy.png" alt="theme"></button>
+</a>
+<script>
+  const btn = document.getElementById("myButton");
+  window.addEventListener("scroll", function () {
+    if (window.scrollY === 0) {
+      btn.style.opacity = "1";
+      btn.style.pointerEvents = "auto";
+    } else {
+      btn.style.opacity = "0";
+      btn.style.pointerEvents = "none";
+    }
+  });
+</script>
+
 <div id="back">
   <header>
-    <a href="home.html">
-    <img id="logo" src="white logo.png" alt="logo">
-    </a>
     <nav>
-    <strong> 
-      <div class="dropdown-container">
-        <button class="dropdown-button">Car </button>
-        <div class="dropdown-content">
-          <a href="m-series.html">m-series</a>
-          <a href="i-series.html">i-series</a>
-          <a href="x-series.html">x-series</a>
-        </div>
+      <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
+      <div class="nav-links">
+          <a class="home" href="/Ahmed/index.html">Home</a>
+          <div class="dropdown-container">
+            <button class="dropdown-button">Car </button>
+            <div class="dropdown-content">
+              <a href="m-series.html">m-series</a>
+              <a href="i-series.html">i-series</a>
+              <a href="x-series.html">x-series</a>
+            </div>
+          </div>
+          <a class="about" href="#about">About</a>
+          <a class="contact" href="#contact">Contact</a>
       </div>
-      <a href="#about">about</a>
-      <a href="#contact">contact</a>
-      <a class="X" href="https://en.wikipedia.org/wiki/BMW"target="_blank">more about bmw</a>
-    </strong>
+      <div class="login-signup">
+          <a class="login-btn" href="/Ahmed/login.html">LOG IN</a>
+          <a class="signup-btn" href="/Ahmed/signup.html"> GET STARTED</a>
+      </div>
     </nav>
   </header>
   
