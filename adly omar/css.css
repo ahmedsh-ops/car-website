@@ -69,21 +69,7 @@ button:hover {
     color: #000000;
 }
 
-footer {
-    background-color: #1a1a1a;
-    color: #bebebe;
-    text-align: center;
-    padding: 15px;
-    margin-top: 50px;
-}
 
-footer a {
-    color: #bebebe;
-}
-
-footer a:hover {
-    color: #9e1b1b;
-}
 
 #topBtn {
     position: fixed;
@@ -211,6 +197,7 @@ nav {
     background-color: #000000;
     padding: 20px;
     text-align: center;
+    width: 100%;
   }
   
   .logo2 {

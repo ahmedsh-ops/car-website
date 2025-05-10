@@ -30,7 +30,7 @@ let key = [
     {name: 'BMW', link: '/abderhman/home page-dark/home.html'},
     {name: 'Porsche', link: '/Amr_Adel/porsche_web.html'},
     {name: 'Lamborghini', link: '/El-hassan/Lamborghini.html'},
-    {name: 'Mercedes-Benz', link: '/HTML5 _ ADLY OMAR.html'},
+    {name: 'Mercedes-Benz', link: '/adly omar/HTML5 _ ADLY OMAR.html'},
     {name: 'McLaren', link: '/Ali/mclaren/maclaren.html'}
 ];
 
