@@ -9,24 +9,43 @@
 </head>
 <body>
 <div id="back">
-  <header>
-    <a href="home.html">
-      <img id="logo" src="white logo.png" alt="logo">
-      </a>
-      <nav>
-      <strong> 
-        <div class="dropdown-container">
-          <button class="dropdown-button">Car </button>
-          <div class="dropdown-content">
-            <a href="m-series.html">m-series</a>
-            <a href="i-series.html">i-series</a>
-            <a href="x-series.html">x-series</a>
+  <button onclick="scrollToTop()" id="scrollBtn" title="Go to top">↑</button>
+  <script>
+    // Show button after scrolling
+    window.onscroll = function() {
+      const btn = document.getElementById("scrollBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+  
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+   <header>
+    <nav>
+      <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
+      <div class="nav-links">
+          <a class="home" href="home.html">Home</a>
+          <div class="dropdown-container">
+            <button class="dropdown-button">Car </button>
+            <div class="dropdown-content">
+              <a href="m-series.html">m-series</a>
+              <a href="i-series.html">i-series</a>
+              <a href="x-series.html">x-series</a>
+            </div>
           </div>
-        </div>
-        <a href="#about">about</a>
-        <a href="#contact">contact</a>
-        <a class="X" href="https://en.wikipedia.org/wiki/BMW"target="_blank">more about bmw</a>
-      </strong>
+          <a class="about" href="#about">About</a>
+          <a class="contact" href="#contact">Contact</a>
+      </div>
+      <div class="login-signup">
+          <a class="login-btn" href="login.html">LOG IN</a>
+          <a class="signup-btn" href="signup.html"> GET STARTED</a>
+      </div>
+    </nav>
   </header>
   <div id="slogan">
     <h1>x-series Conquer Every Road.</h1>

@@ -9,109 +9,83 @@ header{
     background-color: hsl(0, 0%, 63%);
     
 }
-.links{list-style: none;}
-.link, a{
-    font-weight: 500;
-    font-size: 16px;
-    color: #ffffff;
-    text-decoration: none;
-    padding-right: 50px;
-    }
-    .links a:hover{
-        text-decoration: underline;
-        color: #a6192e;
-            }
-    .links .link{
-        display: inline-block;
-        padding: 0 20px;
-    
-    }
-    header{
-        display: flex;
-        justify-content:space-between;
-        align-items: center;
-        padding:30px 10%;
-        background-color: black;
-        height: 10px;
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px auto 0px;
+  padding: 10px 30px;
+  background-color: rgb(0, 0, 0);
+  height: 50px;
+}
 
-      }
-      nav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin: 20px auto 15px;
-        background-color: rgba(0, 0, 0, 0);
-      }
-      
-      .logo {
-        font-size: 24px;
-        margin: 0px 60px 0px -90px;
-        font-weight: bold;
-        color: #ffffff;
-      }
-      
-      .nav-links {
-        display: flex;
-        gap: 20px;
-      }
-      
-      .nav-links a {
-        text-decoration: none;
-        color: #ffffff;
-        font-weight: 500;
-      }
-      
-      .login-signup {
-        display: flex;
-        gap: 15px;
-        margin-right: -150px;
-      }
-      
-      .login-signup a {
-        padding: 8px 20px;
-        border-radius: 5px;
-        font-size: 16px;
-        font-weight: bold;
-        cursor: pointer;
-      }
-      
-      .login-btn {
-        background-color: transparent;
-        border: 1px solid #a6192e;
-        color: #a6192e;
-        border-radius: 5px;
-        transition: 0.2s ;
-      }
-      
-      .login-btn:hover {
-        background-color: #ffffff;
-        color: #a6192e;
-      }
-      
-      .signup-btn {
-        background-color: #9e1b1b;
-        border: none;
-        color: #ffffff;
-        border-radius: 5px;
-        transition: 0.3s ;
-      }
-      
-      .signup-btn:hover {
-        background-color: #ffffff;
-        color: #9e1b1b;
-      }
-      
-      .home , .about , .cars , .contact{
-      color: #ffffff;
-      font-size: 20px;
-      font-weight: 600;
-      transition: 0.3s;
-      }
-      
-      .home:hover , .about:hover , .cars:hover , .contact:hover{
-       color: #9e1b1b;
-       text-decoration: underline;
-      }
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.login-signup {
+  display: flex;
+  gap: 15px;
+}
+
+.login-signup a {
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn {
+  background-color: transparent;
+  border: 1px solid #a6192e;
+  color: #a6192e;
+  border-radius: 5px;
+  transition: 0.2s ;
+}
+
+.login-btn:hover {
+  background-color: #ffffff;
+  color: #a6192e;
+}
+
+.signup-btn {
+  background-color: #a6192e;
+  border: none;
+  color: #ffffff;
+  border-radius: 5px;
+  transition: 0.3s ;
+}
+
+.signup-btn:hover {
+  background-color: #ffffff;
+  color: #a6192e;
+}
+
+.home , .about , .cars , .contact{
+color: #ffffff;
+font-size: 20px;
+font-weight: 600;
+transition: 0.3s;
+}
+
+.home:hover , .about:hover , .cars:hover , .contact:hover{
+ color: #a6192e;
+ text-decoration: underline;
+}
       
       .cover{
         background-image: url(cover.jpg);
@@ -135,8 +109,8 @@ header{
         font-size: 48px;
         letter-spacing: 6px;
         position: relative;
-        left: 130%;
-        margin-top: 300px;
+        left: 150%;
+        margin-top: 400px;
         color: #000000;
       }
       .content p{
@@ -144,7 +118,7 @@ header{
         color: #f8f6f6;
         letter-spacing: 2px;
         position: relative;
-        left: 130%;
+        left: 150%;
         font-size: bold;
       }
 .container{
@@ -231,4 +205,10 @@ button{
 }
 .footer-links a:hover{
     color: #9e1b1b;
+}
+.buttons a{
+  text-decoration: none;
+  color: #bebebe;
+  font-weight: bold;
+
 }
