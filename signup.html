@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="signup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
+    <div class="nav-links">
+        <a class="home" href="index.html">Home</a>
+        <a class="cars" href="index.html">Cars</a>
+        <a class="about" href="#">About</a>
+        <a class="contact" href="#hero">Contact</a>
+    </div>
+    <div class="login-signup">
+        <a class="login-btn" href="login.html">LOG IN</a>
+        <a class="signup-btn" href="signup.html"> GET STARTED</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="welcome" class="welcome"> 
+      <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
+      </div>
+    <h2>Create Account</h2>
+    <form>
+        <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="First Name">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Last Name">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Password">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        </div>
+        
+        <div class="div">
+          <input class="checkbox" type="checkbox" id="agreeTerms">
+        <p class="terms">I agree to the terms and conditions</p>
+        </div> 
+        <button type="submit" class="signup">create account</button>
+    </form>
+    <p class="login-link">Already have an account? <a href="#">Log in</a></p>
+</div>
+<hr>
+<div class="footer">
+  <div class="footer">
+      <div class="footer-container">
+
+        <div class="logo2"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
+
+        <div class="bar">
+          <a class="home" href="#">Home</a>
+          <a class="cars" href="#cars">Cars</a>
+          <a class="about" href="#">About</a>
+          <a class="contact" href="#hero">Contact</a>
+      </div>
+      
+        <div class="social-media">
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook" ></i></a>
+            <a href="#"><i class="fa-brands fa-instagram" ></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2023 Vontoro-car, All rights reserved</p>
+      </div>
+  </div>
+</div>
+
+<script src="signup.js"></script>
+
+</body>
+</html>
