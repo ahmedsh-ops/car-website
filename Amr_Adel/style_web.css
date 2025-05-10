@@ -159,6 +159,7 @@ nav a:hover {
     min-width: 160px;
     box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
     z-index: 1;
+    border-radius: 5px;
   }
   
   .dropdown-content a {
@@ -169,8 +170,10 @@ nav a:hover {
   }
   
   .dropdown-content a:hover {
-    /* width: 100%; */
-    width: 200px;
+    border-radius: 2px;
+    box-shadow: 1px 1px 3px 2px rgb(47, 44, 44) ;
+    transform: translateY(-3px);
+    width: 205px;
     background-color: #f1f1f1;
     color: #9e1b1b;
   }
@@ -191,7 +194,12 @@ nav a:hover {
 .list{
     color: white;
 }
-
+.list li strong{
+  color: white;
+}
+h2 i{
+  color:white;
+}
 .intro video{
    
     width: 100%;
@@ -253,7 +261,7 @@ footer .buy {
     
 }
 .buy a{
-color: rgb(255, 255, 255);
+color:black;
 text-decoration: none;
 }
 .buy a:hover{

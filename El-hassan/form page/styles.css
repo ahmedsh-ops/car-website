@@ -2,16 +2,16 @@
 *{font-family: 'poppins',sans-serif;}
 body{
   background-image: url(formpageimgs/formbackground.jpg);
-  background-size: cover;
+  background-size: 500px 600px;
 }
 .form-container {
-  max-width: 500px;
-  margin: 40px auto;
-  padding: 20px;
-  background: #fff;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: all 0.3s ease 0s;
+  max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease 0s;
 }
 .form-container:hover{
       transform: translateY(-10px);
@@ -33,18 +33,20 @@ body{
 .form-container input,
 .form-container select,
 .form-container textarea {
-  width: 100%;
-  padding: 8px;
-  margin-bottom: 15px;
-  border-radius: 5px;
-  border: 1px solid #ccc;
-  font-size: 14px;
-  transition: all 0.3s ease 0s;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    transition: all 0.3s ease 0s;
+
 }
 .form-container input:hover,
 .form-container select:hover,
 .form-container textarea:hover {
-     background-color: #c2c2c2de;
+     background-color: #c2c2c2c2;
+     transform: translateX(-5px);
+     width: 97%;
 
 }
 
@@ -57,7 +59,7 @@ body{
     color: white;
     padding: 8px 12px;
     border: none;
-    border-radius: 5px;
+    border-radius: 20px;
     cursor: pointer;
 }
 .buy-button:hover{
