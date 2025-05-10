@@ -1,0 +1,702 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: #000000;
+    box-sizing: border-box ;  
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+
+body{
+    line-height: 1.2;
+    background-color:#ffffff ;
+    font-family: Arial, sans-serif;
+    
+}
+.loading {
+  top: 0;
+  left: 0;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  z-index: 9999;
+}
+
+.v{
+  color:rgb(0, 0, 0); 
+  font-size: 40px; 
+  padding: 5px; 
+  width: 100px; 
+  height: 50px; 
+  background-color: #3D5A80; 
+  border-radius: 25px;
+}
+
+.loading-text{
+  font-size: 40px;
+  color: #000000;
+  width: 50%;
+  margin: auto;
+  text-align: center;
+  font-family: tahoma;
+  overflow: hidden;
+  animation: typing 2s steps(50) infinite;
+
+}
+@keyframes typing {
+  from { width: 0 }
+}
+
+
+header{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+/*
+.logo{
+
+  font-size: 35px;
+  font-weight: bold ;
+  margin: 0px 0px;
+  color: #d4d4d4;
+  height: 60px;
+    transform: translate( 0px, 0px);
+}*/
+
+.container{
+    background-color: #00000000;
+    height: 960px;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px auto 0px;
+    padding: 0px 30px;
+    background-color: rgba(0, 0, 0, 0);
+}
+.V{
+  color:rgb(0, 0, 0); 
+  font-size: 30px; 
+  padding: 5px; 
+  width: 100px; 
+  height: 50px; 
+  background-color: #3D5A80;
+  border-radius: 25px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+}
+
+.login-signup {
+    display: flex;
+    gap: 15px;
+}
+
+.login-signup a {
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn {
+    background-color: transparent;
+    border: 1px solid #3D5A80;
+    color: #3D5A80;
+    border-radius: 5px;
+    transition: 0.2s ;
+}
+
+.login-btn:hover {
+    background-color: #000000a1;
+    color: #3D5A80;
+}
+
+.signup-btn {
+    background-color: #3D5A80;
+    border: none;
+    color: #ffffff;
+    border-radius: 5px;
+    transition: 0.3s ;
+}
+
+.signup-btn:hover {
+    background-color: #000000;
+    color: #3D5A80;
+}
+
+.home , .about , .cars , .contact{
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.home:hover , .about:hover , .cars:hover , .contact:hover{
+   color: #3D5A80;
+   text-decoration: underline;
+}
+
+.login-signup2{
+   display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.login-signup2 a {
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.welcome {
+  opacity: 0;
+  transform: translateX(-150px);
+  transition:  1.5s ;
+}
+
+.welcome.show-car {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+@media  (max-width: 1000px) {
+    
+    .b{
+        width: 85%;
+        margin: 200px 50px;
+    }
+    .k .links{
+        background-color: #ffffff00;
+        padding: 10px;
+
+        margin: auto ;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+    .home , .about , .cars , .contact{
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+    
+     .home:hover , .about:hover , .cars:hover , .contact:hover{
+        color: #3D5A80;
+        text-decoration: underline;
+    }
+    
+
+
+    .b .A{ 
+        color: #000000;
+        width: 80%;
+        font-size: 20px;
+    }
+    
+    .b .A .span{
+        color: #3D5A80;
+        display: block;
+        font-size: 30px;
+    }
+    
+    
+    .b .P{
+        color: #f5f3f3;
+        width: 30%;
+        font-size: 2px;
+    }
+
+    .search{
+        width: 150px;
+        height: 15px;
+        background-color: #ffffff59;
+        border: 1px solid #3D5A80;
+        margin:80px auto 0;
+        border-radius:15px;
+    }
+    .box{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 10px;
+    }
+    
+    .search input{
+        background: transparent;
+        flex: 1;
+        height: 11px;
+        border: 0;
+        outline: 0;
+        padding: 0px 0px;
+        font-size: 10px;
+        color: #000000;
+    }
+    
+    .search button{
+        background: transparent;
+        outline: 0;
+        border: 0;
+    }
+    
+    .search button .fa-solid{
+        width: 13px;
+        color: #000000;
+        font-size: 10px;
+        cursor: pointer;
+    }
+    ::placeholder{
+        color: #555;
+    }
+    
+    .re-box{
+        width: 150px;
+        background-color: #ffffff;
+        margin: 0px auto 0;
+        border-radius: 0px 0px 15px 15px;
+    }
+    
+    .re-box ul{
+        border-top: 1px solid #3D5A80;
+        padding: 15px 10px;
+        z-index: 999
+    }
+    
+    .re-box ul li{
+        list-style: none;
+        padding: 15px 10px;
+        border-radius: 3px;
+        cursor: pointer;
+    }
+    .re-box ul li:hover{
+        background-color: #3D5A80;
+        color: #ffffff;
+    }
+
+
+}
+
+@media (max-width: 500px) {
+    .k .links{
+        background-color: #ffffff00;
+        padding: 10px;
+        width:50%;
+        margin: auto ;
+        display: flex;
+        justify-content: space-between;
+    }
+
+   
+
+    .home , .about , .cars , .contact{
+        color: #ffffff;
+        font-size: 10px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+    
+     .home:hover , .about:hover , .cars:hover , .contact:hover{
+        color: #3D5A80;
+        text-decoration: underline;
+    }
+       
+    
+    .login{
+        color: #ffffff;
+        font-size: 8px;
+        font-weight: 600;
+        transition:  0.5s;
+        margin: 10px 10px 10px 0px;
+        align-items: center;
+        padding: 6px ;
+        border: 1px solid #3D5A80;
+        border-radius: 5px;
+    }
+    .login:hover{
+        background:#ffffff;
+        color: #3D5A80;
+    }
+    .signup{
+        background-color: #3D5A80;
+        color: #ffffff;
+        font-size: 10px;
+        font-weight: 600;
+        padding: 4px 8px;
+        border-radius: 5px;
+        margin: 10px 0px 10px 10px;
+        transition: 0.5s ;
+    }
+    .signup:hover{
+        background:#ffffff;
+        color: #3D5A80;
+        font-size: 10px;
+        font-weight: 600;
+        border-radius: 5px;
+    }
+}
+ 
+
+
+.b{
+    z-index: 1;
+    margin:  150px 0px 0px 0px;
+}
+
+.b .A{ 
+    color: #b8b8b8;
+    width: 80%;
+    font-size: 40px;
+}
+
+.b .A .span{
+    color: #3D5A80;
+    display: block;
+    font-size: 70px;
+}
+
+
+.b .P{
+    color:#ffffff;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 15px;
+}
+
+.search{
+    width: 400px;
+    height: 35px;
+    background-color: #00000046;
+    border: 1px solid #3D5A80;
+    margin:180px auto 0;
+    border-radius:15px;
+}
+.boxx{
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+}
+
+.search input{
+    background: transparent;
+    flex: 1;
+    height: 22px;
+    border: 0;
+    outline: 0;
+    padding: 0px 0px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.search button{
+    background: transparent;
+    outline: 0;
+    border: 0;
+}
+
+.search button .fa-solid{
+    width: 25px;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+}
+::placeholder{
+    color: #555;
+}
+
+.re-box{
+    width: 400px;
+    background-color: #ffffff;
+    margin: 0px auto 0;
+    border-radius: 0px 0px 15px 15px;
+}
+
+.re-box ul{
+    border-top: 1px solid #3D5A80;
+    padding: 15px 10px;
+    z-index: 999;
+}
+
+.re-box ul li{
+    list-style: none;
+    padding: 15px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.re-box ul li:hover{
+    background-color: #3D5A80;
+    color: #ffffff;
+}
+
+
+.my-section { 
+    background-image: url("https://cas.volvocars.com/image/dynamic/MY24_2317/539/exterior-v3/RB/73400/R78000/R190/FN01/TC06/_/_/_/JT02/GR08/T101/TJ02/NP02/TM04/_/CB04/EV05/JB0A/T221/LF05/VP09/FH01/_/_/_/default.jpg?market=eg&client=pdps&angle=106&w=1920&imdensity=1");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 960px;
+    position: relative;
+  }
+
+  .box {
+    opacity: 0;
+    transform: translateY(100px);
+    transition:  1s ;
+  }
+  
+  .box.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-color: #3D5A80 ;
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+  }
+  
+  .content h2 {
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    color: white;
+    border: 1px solid white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: white;
+    color: black;
+  }
+
+  .h{
+    color: #000000;
+    font-size:70px;
+    font-weight: bold;
+    border: 1px solid #3D5A80;
+    border-radius:50px;
+    padding: 40px 30px;
+  }
+
+ .h1{
+    color: #000000;
+    font-size:70px;
+    font-weight: bold;
+ }
+
+ .p{
+    color: #000000;
+    font-size: 20px;
+ }
+
+ .types{
+    display: flex;
+    gap: 5%;
+    flex-wrap: wrap;
+    justify-content: center;
+    scroll-behavior: smooth;
+  
+  }
+  
+  .type{
+    background-image: url("https://i.pinimg.com/736x/03/ee/4d/03ee4d3cd9d8f1d0026d966f102a7d0f.jpg"); ;
+    background-size: cover;
+    color: azure;
+    height: 500px;
+    width: 450px;
+    margin: 30PX auto;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  video{
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    border-radius: 0px 0px 10px 10px;
+  }
+  
+  .text {
+    padding: 20px;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+  }
+  
+  
+  .text h2 {
+    margin: -10px 0px 0px 0px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  
+  .text p {
+    margin-bottom: 10px; 
+    font-size: 10px;
+    color:#ffffff;
+  }
+  
+  .sp{
+    display: block;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+  
+  
+  .text a {
+    padding: 10px 20px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-weight: bold;
+  
+  
+  }
+  
+  .text a:hover {
+    background-color: whitesmoke;
+    color: #3D5A80; 
+  }
+  
+  @media (max-width: 965px){
+    .types{
+      flex-direction: column ;
+    }
+  
+    .type{
+      background-color: black;
+      color: azure;
+      height: 500px;
+      width: 90%;
+      margin: 30PX auto;
+      border-radius: 20px;
+    }
+  }
+.theme {
+    position: fixed; 
+    bottom: 20px;
+    right: 20px;
+    background-color: #3D5A80; 
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 30px;
+    z-index: 999; 
+}
+
+.theme:hover {
+    background-color: #000000;
+    color: #3D5A80; 
+    border: 2px solid #3D5A80; 
+}
+
+.footer{
+  background-color: #fffbfb;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo2 {
+font-size: 24px;
+font-weight: bold;
+color: #000000;
+margin: 40px 0px;
+height: 60px;
+
+}
+
+.bar{
+margin: 0px 0px 30px;
+
+}
+.bar a{
+  color: #000000;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+  width: 100%;
+  padding: 40px;
+}
+
+
+.social-icons a {
+  margin-right: 10px;
+  color: #030303;
+}
+
+.social-icons i {
+  margin-right: 20px;
+  color: #dad8d8;
+}
+.social-icons i:hover {
+  color: #3D5A80;
+}
+
+
+.copyright{
+  color: #000000a2;
+  font-size: 17px;
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px 0;
+}
