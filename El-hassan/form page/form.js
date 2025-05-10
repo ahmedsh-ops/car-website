@@ -10,6 +10,6 @@ if (carName) {
 if (carPrice) {
   document.getElementById('price').value = decodeURIComponent(carPrice);
 }
-function showAlert(){ 
-  alert("We Have Recieved Your Order,We Will Contact You At Your E-mail");
+function showAlert() {
+  alert("We Have Recived Your Order,We Will contact You on E-mail")
 }
