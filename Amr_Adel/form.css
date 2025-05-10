@@ -36,7 +36,7 @@ body{
   width: 100%;
   padding: 8px;
   margin-bottom: 15px;
-  border-radius: 5px;
+  border-radius: 10px;
   border: 1px solid #ccc;
   font-size: 14px;
   transition: all 0.3s ease 0s;
@@ -45,6 +45,7 @@ body{
 .form-container select:hover,
 .form-container textarea:hover {
      background-color: #c6c6c6de;
+     width: 95%;
 
 }
 
