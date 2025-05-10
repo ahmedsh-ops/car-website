@@ -52,14 +52,66 @@
     function scrollToTop() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
+   
   </script>
 
 </body>
 </html>
 
 <body>
-
+  <body>
+    <!-- شريط التنقل -->
+    <nav>
+      <div class="logo">
+        <span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO
+      </div>
+      <div class="nav-links">
+        <a class="home" href="#">Home</a>
+        <a class="cars" href="#cars">Cars</a>
+        <a class="about" href="#">About</a>
+        <a class="contact" href="#hero">Contact</a>
+      </div>
+      <div class="login-signup">
+        <a class="login-btn" href="login.html">LOG IN</a>
+        <a class="signup-btn" href="signup.html">GET STARTED</a>
+      </div>
+    </nav>
+  
+    <!-- الساعة الرقمية -->
+    <div id="currentTime" style="font-size: 1.2em; color: #bebebe; margin: 10px 30px;"></div>
+  
+    <!-- باقي محتوى الصفحة -->
+    <header>
+      <h1>Welcome to Mercedes-Benz Models Showcase</h1>
+    </header>
+  
+    <!-- كود JavaScript للساعة -->
+    <script>
+      function updateTime() {
+        const now = new Date();
+        const options = {
+          weekday: 'long',
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: false
+        };
+        const formattedTime = now.toLocaleString('ar-EG', options);
+        document.getElementById("currentTime").textContent = formattedTime;
+      }
+  
+      setInterval(updateTime, 1000);
+      updateTime();
+    </script>
+  </body>
+  
 <header>
+  
+
+  
     <h1>Welcome to Mercedes-Benz Models Showcase</h1>
 
 
