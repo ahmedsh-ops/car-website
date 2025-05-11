@@ -2,7 +2,7 @@ window.addEventListener('load', function () {
   setTimeout(function () {
     document.getElementById('loading').style.display = 'none';
     document.getElementById('main-content').style.display = 'block';
-  }, 3000);
+  }, 2000);
 });
 
 let isTheme1 = true;
