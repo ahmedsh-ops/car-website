@@ -26,9 +26,7 @@ body{
   font-size: 24px;
   z-index: 9999;
 }
-@keyframes typing {
-  from { width: 0 }
-}
+
 
 .v{
   color:rgb(255, 255, 255); 
@@ -50,6 +48,9 @@ body{
   overflow: hidden;
   animation: typing 2s steps(50) infinite;
 
+}
+@keyframes typing {
+  from { width: 0 }
 }
 
 
