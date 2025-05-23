@@ -1,14 +1,14 @@
-
-*{
+* {
 
   color: #000000;
   text-decoration: none;
   scroll-behavior: smooth;
 }
-body{
+
+body {
   line-height: 1.2;
   background-color: #000000;
- /* background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80");*/
+  /* background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80");*/
   background-size: cover;
   background-position: center;
   font-family: Arial, sans-serif;
@@ -59,7 +59,7 @@ nav {
   border: 1px solid #9e1b1b;
   color: #9e1b1b;
   border-radius: 5px;
-  transition: 0.2s ;
+  transition: 0.2s;
 }
 
 .login-btn:hover {
@@ -72,7 +72,7 @@ nav {
   border: none;
   color: #ffffff;
   border-radius: 5px;
-  transition: 0.3s ;
+  transition: 0.3s;
 }
 
 .signup-btn:hover {
@@ -81,17 +81,24 @@ nav {
 }
 
 
-.home , .about , .cars , .contact{
-color: #ffffff;
-font-size: 20px;
-font-weight: 600;
-transition: 0.3s;
+.home,
+.about,
+.cars,
+.contact {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
 }
 
-.home:hover , .about:hover , .cars:hover , .contact:hover{
- color: #9e1b1b;
- text-decoration: underline;
+.home:hover,
+.about:hover,
+.cars:hover,
+.contact:hover {
+  color: #9e1b1b;
+  text-decoration: underline;
 }
+
 .container {
   max-width: 500px;
   margin: 100px auto;
@@ -101,10 +108,10 @@ transition: 0.3s;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
-.welcome{
+.welcome {
   opacity: 0;
   transform: translateX(30px);
-  transition:  1s ;
+  transition: 1s;
 }
 
 h1 {
@@ -113,6 +120,7 @@ h1 {
   font-size: 40px;
   color: #9e1b1b;
 }
+
 h2 {
   text-align: center;
   margin-bottom: 30px;
@@ -154,7 +162,7 @@ input {
 
 }
 
-.div{
+.div {
   margin: 10px auto;
 }
 
@@ -189,26 +197,27 @@ input {
   font-weight: 500;
 }
 
-.footer{
+.footer {
   background-color: #000000;
   padding: 20px;
   text-align: center;
 }
 
 .logo2 {
-font-size: 24px;
-font-weight: bold;
-color: #ffffff;
-margin: 40px 0px;
-height: 60px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 40px 0px;
+  height: 60px;
 
 }
 
-.bar{
-margin: 0px 0px 30px;
+.bar {
+  margin: 0px 0px 30px;
 
 }
-.bar a{
+
+.bar a {
   color: #ffffff;
   font-size: 15px;
   font-weight: 600;
@@ -227,12 +236,13 @@ margin: 0px 0px 30px;
   margin-right: 20px;
   color: #dad8d8;
 }
+
 .social-icons i:hover {
   color: #9e1b1b;
 }
 
 
-.copyright{
+.copyright {
   color: #cecece;
   font-size: 17px;
   margin-top: 20px;

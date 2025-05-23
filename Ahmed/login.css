@@ -1,14 +1,14 @@
-
-*{
+* {
 
   color: #000000;
   text-decoration: none;
   scroll-behavior: smooth;
 }
-body{
+
+body {
   line-height: 1.2;
   background-color: #000000;
- /* background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80");*/
+  /* background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80");*/
   background-size: cover;
   background-position: center;
   font-family: Arial, sans-serif;
@@ -59,7 +59,7 @@ nav {
   border: 1px solid #a6192e;
   color: #a6192e;
   border-radius: 5px;
-  transition: 0.2s ;
+  transition: 0.2s;
 }
 
 .login-btn:hover {
@@ -72,7 +72,7 @@ nav {
   border: none;
   color: #ffffff;
   border-radius: 5px;
-  transition: 0.3s ;
+  transition: 0.3s;
 }
 
 .signup-btn:hover {
@@ -80,31 +80,38 @@ nav {
   color: #9e1b1b;
 }
 
-.home , .about , .cars , .contact{
-color: #ffffff;
-font-size: 20px;
-font-weight: 600;
-transition: 0.3s;
+.home,
+.about,
+.cars,
+.contact {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
 }
 
-.home:hover , .about:hover , .cars:hover , .contact:hover{
- color: #9e1b1b;
- text-decoration: underline;
+.home:hover,
+.about:hover,
+.cars:hover,
+.contact:hover {
+  color: #9e1b1b;
+  text-decoration: underline;
 }
 
-.welcome{
+.welcome {
   opacity: 0;
   transform: translateX(30px);
-  transition:  1s ;
+  transition: 1s;
 }
 
-h2{
+h2 {
   font-size: 24px;
   font-weight: bold;
   color: #ffffff;
   text-align: center;
   margin-bottom: -20px;
 }
+
 .container {
   color: #9e1b1b;
   display: flex;
@@ -130,7 +137,7 @@ h2{
 
 
 
- input {
+input {
   width: 94%;
   padding: 10px;
   border: 2px solid #9e1b1b;
@@ -172,6 +179,7 @@ button:hover {
   text-decoration: none;
   font-size: 14px;
 }
+
 .footer-text {
   font-size: 12px;
   margin-top: 10px;
@@ -180,26 +188,27 @@ button:hover {
   text-decoration: none;
 }
 
-.footer{
+.footer {
   background-color: #000000;
   padding: 20px;
   text-align: center;
 }
 
 .logo2 {
-font-size: 24px;
-font-weight: bold;
-color: #ffffff;
-margin: 40px 0px;
-height: 60px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 40px 0px;
+  height: 60px;
 
 }
 
-.bar{
-margin: 0px 0px 30px;
+.bar {
+  margin: 0px 0px 30px;
 
 }
-.bar a{
+
+.bar a {
   color: #ffffff;
   font-size: 15px;
   font-weight: 600;
@@ -218,12 +227,13 @@ margin: 0px 0px 30px;
   margin-right: 20px;
   color: #dad8d8;
 }
+
 .social-icons i:hover {
   color: #9e1b1b;
 }
 
 
-.copyright{
+.copyright {
   color: #cecece;
   font-size: 17px;
   margin-top: 20px;
@@ -231,5 +241,3 @@ margin: 0px 0px 30px;
   padding: 10px 0;
   background-color: #00000000;
 }
-
-
