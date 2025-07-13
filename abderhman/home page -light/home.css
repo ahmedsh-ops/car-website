@@ -16,10 +16,11 @@ header{
 
   nav {
     display: flex;
+    position: fixed;
     justify-content: space-between;
     align-items: center;
     margin:20px auto 0px;
-   
+    width: 100%;
     padding: 0px 30px;
     background-color: rgba(0, 0, 0, 0);
   }

@@ -8,16 +8,18 @@
 }
 
 body {
-    background-color: #f5f5f5;
+    background-color: #000000;
     color: #333;
 }
 nav {
+  position: fixed;
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   /* margin: 20px auto 0px; */
-  padding: 0px 30px;
-  background-color: rgb(0, 0, 0);
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0);
   height: 70px;
 }
 
@@ -42,8 +44,7 @@ border-radius: 25px;
 
 .nav-links {
   display: flex;
-  gap: 40px;
-  margin-left: 150px;
+  gap: 70px;
 }
 
 .nav-links a {

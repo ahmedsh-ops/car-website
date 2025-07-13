@@ -49,14 +49,12 @@ reInput.addEventListener('input', function () {
 
   display(result);
 });
-/*************  ✨ Windsurf Command ⭐  *************/
 /**
  * Updates the inner HTML of the 'reBox' element with a list of car names and their corresponding links.
  * 
  * @param {Array} result - An array of objects, each containing 'name' and 'link' properties for cars.
  */
 
-/*******  d7637421-301c-41ef-a3a9-dc9b085477a9  *******/
 function display(result) {
   const content = result.map((car) => {
     return `<li><a href="${car.link}">${car.name}</a></li>`;
