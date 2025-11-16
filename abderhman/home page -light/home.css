@@ -112,7 +112,7 @@ header{
   }
 
 .dropdown-content {
-  display: none;
+  display: block;
   position: absolute;
   background-color:#9e1b1b6c;
   min-width: 160px;
