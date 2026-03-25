@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,44 +8,47 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="home.css">
 </head>
+
 <body>
   <button onclick="scrollToTop()" id="scrollBtn" title="Go to top">↑</button>
-<script>
-  // Show button after scrolling
-  window.onscroll = function() {
-    const btn = document.getElementById("scrollBtn");
-    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
-      btn.style.display = "block";
-    } else {
-      btn.style.display = "none";
-    }
-  };
+  <script>
+    // Show button after scrolling
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
 
-  function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-</script>
-<a href="/abderhman/home page-dark/home.html">
-<button id="myButton"><img src="light-theme-icon-2048x2048-ymrfkxsy.png" alt="theme"></button>
-</a>
-<script>
-  const btn = document.getElementById("myButton");
-  window.addEventListener("scroll", function () {
-    if (window.scrollY === 0) {
-      btn.style.opacity = "1";
-      btn.style.pointerEvents = "auto";
-    } else {
-      btn.style.opacity = "0";
-      btn.style.pointerEvents = "none";
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-  });
-</script>
+  </script>
+  <a href="/abderhman/home page-dark/home.html">
+    <button id="myButton"><img src="light-theme-icon-2048x2048-ymrfkxsy.png" alt="theme"></button>
+  </a>
+  <script>
+    const btn = document.getElementById("myButton");
+    window.addEventListener("scroll", function () {
+      if (window.scrollY === 0) {
+        btn.style.opacity = "1";
+        btn.style.pointerEvents = "auto";
+      } else {
+        btn.style.opacity = "0";
+        btn.style.pointerEvents = "none";
+      }
+    });
+  </script>
 
-<div id="back">
-  <header>
-    <nav>
-      <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
-      <div class="nav-links">
+  <div id="back">
+    <header>
+      <nav>
+        <div class="logo"><span class="V"
+            style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO
+        </div>
+        <div class="nav-links">
           <a class="home" href="home.html">Home</a>
           <div class="dropdown-container">
             <button class="dropdown-button">Car </button>
@@ -56,47 +60,51 @@
           </div>
           <a class="about" href="#about">About</a>
           <a class="contact" href="/Omar_shehata/Contact.html">Contact</a>
-      </div>
-      <div class="login-signup">
+        </div>
+        <div class="login-signup">
           <a class="login-btn" href="/Ahmed/login.html">LOG IN</a>
           <a class="signup-btn" href="/Ahmed/signup.html"> GET STARTED</a>
-      </div>
-    </nav>
-  </header>
-  
+        </div>
+      </nav>
+    </header>
+
     <div class="hero">
-        <h1>the ultimate driving machine</h1>
+      <h1>the ultimate driving machine</h1>
     </div>
-  <div class="models">
-    <div class="model-card">
-      <a href="i-series.html">
-        <img src="i-series.png" alt="i-series">
+    <div class="models">
+      <div class="model-card">
+        <a href="i-series.html">
+          <img src="i-series.png" alt="i-series">
           <div class="info">
             <h3>i-series</h3>
           </div>
-      </a> 
-    </div>  
-    <div class="model-card">
-      <a href="m-series.html">
-        <img src="m-series.png" alt="m-series">
+        </a>
+      </div>
+      <div class="model-card">
+        <a href="m-series.html">
+          <img
+            src="https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/all-models/m-performance-automobile/i7-m70-xdrive/neue-formate/bmw-i7-m70-hd-011.jpg?imwidth=1920"
+            alt="m-series">
           <div class="info">
-              <h3>m-series</h3>
+            <h3>m-series</h3>
           </div>
-      </a>
-    </div>
-    <div  id="X" class="model-card">
-      <a  href="x-series.html">
-        <img  src="x.png" alt="x-series">
-        <div class="info">     
-          <h3>x-series</h3>
-        </div>
-      </a>
+        </a>
+      </div>
+      <div id="X" class="model-card">
+        <a href="x-series.html">
+          <img src="x.png" alt="x-series">
+          <div class="info">
+            <h3>x-series</h3>
+          </div>
+        </a>
+      </div>
     </div>
   </div>
-</div>
   <section id="about">
     <h2>About BMW</h2>
-    <p>BMW is a German luxury vehicle manufacturer known for its performance, design, and engineering excellence. With a legacy of innovation and sporty elegance, BMW continues to lead in both electric and performance-driven automotive technology.</p>
+    <p>BMW is a German luxury vehicle manufacturer known for its performance, design, and engineering excellence. With a
+      legacy of innovation and sporty elegance, BMW continues to lead in both electric and performance-driven automotive
+      technology.</p>
   </section>
 
   <section id="contact">
@@ -109,4 +117,5 @@
     <p>&copy; 2025 Vantoro. All rights reserved.</p>
   </footer>
 </body>
+
 </html>
