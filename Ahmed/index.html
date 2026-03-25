@@ -57,8 +57,6 @@
         <a href="login.html">Log In</a>
         <a href="signup.html" class="cta-porsche" style="padding: 10px 25px; font-size: 11px;">Register</a>
       </div>
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <i class="fa-regular fa-heart"></i>
     </div>
   </nav>
 
@@ -172,25 +170,52 @@
     </div>
   </section>
 
-  <!-- Section: Testimonials -->
+  <!-- Section: FAQ -->
   <section class="section-padding" style="background: #fafafa;">
     <div style="text-align: center; margin-bottom: 80px;">
-      <h2 style="font-size: 42px;">The Luxury Experience</h2>
-      <p style="color: var(--text-muted);">Voices from our inner circle.</p>
+      <h2 style="font-size: 32px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px;">FAQ</h2>
+      <p style="color: #888; margin-top: 10px;">Common inquiries for the Vantoro community.</p>
     </div>
-    <div class="testimonials-grid">
-      <div class="testimonial-card">
-        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-            class="fas fa-star"></i><i class="fas fa-star"></i></div>
-        <p>"Vantoro understands that a car is not just a machine, but a soul. Their service is truly beyond compare."
-        </p>
-        <h4>— Julian Thorne</h4>
+    
+    <div class="faq-section">
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>How do I schedule a private viewing?</h3>
+          <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>You can contact our specialists via the "Private Inquiry" button or our contact page to schedule an exclusive, private viewing at our Cairo showroom.</p>
+        </div>
       </div>
-      <div class="testimonial-card">
-        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-            class="fas fa-star"></i><i class="fas fa-star"></i></div>
-        <p>"Incredibly seamless acquisition. Highly recommended for any serious automotive connoisseur."</p>
-        <h4>— Elena Rodriguez</h4>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>Does Vantoro offer global shipping?</h3>
+          <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Yes, we provide secure, climate-controlled global logistics and door-to-door delivery for all acquired vehicles in our collection.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>Are custom technical specifications available?</h3>
+          <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>We offer bespoke consultation for additional technical modifications and performance tuning through our direct brand partnerships.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>How can I list my car with Vantoro?</h3>
+          <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Owners of eligible high-end marques can apply to our Heritage Collection. Our specialists will perform a comprehensive 300-point inspection before listing.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -237,6 +262,14 @@
       } else {
         nav.classList.remove('scrolled');
       }
+    });
+
+    // FAQ Toggle
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', () => {
+        const item = q.parentElement;
+        item.classList.toggle('active');
+      });
     });
   </script>
 </body>
