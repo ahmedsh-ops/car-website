@@ -74,9 +74,9 @@ nav.scrolled {
 }
 
 /* Base states for blend-mode accuracy */
-nav .menu-trigger, 
-nav .logo, 
-nav .right-nav, 
+nav .menu-trigger,
+nav .logo,
+nav .right-nav,
 nav a {
   color: #fff !important;
   filter: none;
@@ -240,12 +240,13 @@ nav a {
 /* Brand Grid */
 .brand-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(362px, 1fr));
   gap: 30px;
 }
 
 .brand-card {
   position: relative;
+
   height: 600px;
   overflow: hidden;
   background: var(--bg-accent);
@@ -479,12 +480,16 @@ footer {
     flex-direction: column-reverse;
     padding: 120px 8% 60px;
   }
+
   .metrics-image img {
     width: 100%;
     transform: none;
     margin-bottom: 60px;
   }
-  .metric-data .value { font-size: 60px; }
+
+  .metric-data .value {
+    font-size: 60px;
+  }
 }
 
 .footer-container {
@@ -577,7 +582,9 @@ footer {
 }
 
 @media (max-width: 768px) {
-  .faq-question h3 { font-size: 16px; }
+  .faq-question h3 {
+    font-size: 16px;
+  }
 }
 
 .split-grid {
@@ -602,12 +609,14 @@ footer {
     transform: translateX(100%);
   }
 
-  .split-layout, .split-layout.reverse {
+  .split-layout,
+  .split-layout.reverse {
     flex-direction: column;
     gap: 40px;
   }
 
-  .split-image, .split-content {
+  .split-image,
+  .split-content {
     flex: 1;
     width: 100%;
   }
