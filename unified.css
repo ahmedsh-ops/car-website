@@ -245,8 +245,8 @@ nav a {
 
 /* Brand Grid */
 .brand-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(361px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 30px;
 }
 
@@ -256,6 +256,7 @@ nav a {
   overflow: hidden;
   background: var(--bg-accent);
   transition: var(--transition);
+  flex: 1 1 361px;
 }
 
 .brand-card img {
