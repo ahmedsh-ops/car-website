@@ -1,188 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-
- <head>
-    <meta charset="UTF-8">
-    <title>Mercedes-Benz Models | ADLY OMAR</title>
-    <link rel="stylesheet" href="css.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vantoro | Mercedes Collection</title>
+  <link rel="stylesheet" href="../unified.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 </head>
-<body>
+<body style="background: #fff;">
 
-
-  <!-- زر الرجوع للأعلى -->
-  <button onclick="scrollToTop()" id="topBtn" title="الرجوع للأعلى">↑</button>
-
-  <script>
-    // عند التمرير، إظهار أو إخفاء الزر
-    window.onscroll = function() {
-      const topBtn = document.getElementById("topBtn");
-      if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-        topBtn.style.display = "block";
-      } else {
-        topBtn.style.display = "none";
-      }
-    };
-
-    // عند النقر على الزر، الرجوع للأعلى
-    function scrollToTop() {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  </script>
-
-</body>
-</html>
-
-<body>
-  <nav>
-    <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
-    <div class="nav-links">
-        <a class="home" href="/Ahmed/index.html">Home</a>
-        <a class="cars" href="#cars">Cars</a>
-        <a class="about" href="/Omar_shehata/About.html">About</a>
-        <a class="contact" href="/Omar_shehata/Contact.html">Contact</a>
+  <!-- Global Vantoro Navbar -->
+  <nav id="vantoro-nav" class="scrolled">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
     </div>
-    <div class="login-signup">
-        <a class="login-btn" href="/Ahmed/login.html">LOG IN</a>
-        <a class="signup-btn" href="/Ahmed/signup.html"> GET STARTED</a>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-heart"></i>
     </div>
-  </nav>
-<header>
-    <h1>Welcome to Mercedes-Benz Models Showcase</h1>
+  </nav>
 
-
-    <h2>CLE Cabriolet</h2>
-    <img src="/adly omar/HTML5 _ ADLY OMAR_files/1740019363458.avif" width="50%">
-    <table border ="1" cellpadding="8">
-      <tr><th>Specification</th><th>Details</th></tr>
-      <tr><td>Engine Options</td><td>2.0L I4 Turbo / 3.0L I6 Mild-Hybrid</td></tr>
-      <tr><td>Rated Output</td><td>Up to 381 hp (depending on variant)</td></tr>
-      <tr><td>Torque</td><td>Up to 500 Nm</td></tr>
-      <tr><td>0–100 km/h</td><td>Approx. 5.5 seconds</td></tr>
-      <tr><td>Top Speed</td><td>Electronically limited to 250 km/h</td></tr>
-    </table>
-    
-    <h3>Exterior of the new CLE Cabriolet</h3>
-    <p>The new CLE Cabriolet combines sporty design elements with a stylish fabric acoustic soft top, offering dynamic driving pleasure.</p>
-    
-    <h3>Interior of the new CLE Cabriolet</h3>
-    <p>The high-quality interior, featuring ARTICO leather and Burmester® 3D surround sound system, creates a unique driving experience.</p>
-
-    <button onclick="alert('طلب السيارة CLE Cabriolet')">order now</button>
-    <button onclick="location.href='contact.html'">contact us</button>
-<hr>
-
-    <h2>Mercedes-Benz E-Class Saloon</h2>
-    <img src="/adly omar/HTML5 _ ADLY OMAR_files/123.avif" width="50%">
-    <table border="1" cellpadding="8">
-      <tr><th>Specification</th><th>Details</th></tr>
-      <tr><td>Engine Options</td><td>2.0L I4 / 3.0L I6 Mild-Hybrid</td></tr>
-      <tr><td>Rated Output</td><td>Up to 381 hp (E 450 4MATIC)</td></tr>
-      <tr><td>Torque</td><td>Up to 500 Nm</td></tr>
-      <tr><td>0–100 km/h</td><td>Approx. 4.6 seconds</td></tr>
-      <tr><td>Top Speed</td><td>Electronically limited to 250 km/h</td></tr>
-    </table>
-
-    <h3>Exterior of the E-Class Saloon</h3>
-    <p>With its illuminated radiator shell and dynamic rear end design, the new E-Class Saloon exudes elegance and innovation.</p>
-    
-    <h3>Interior of the E-Class Saloon</h3>
-    <p>Luxurious materials, refined details, and advanced technology make the E-Class Saloon a masterpiece of comfort and performance.</p>
-
-    <button onclick="alert('طلب السيارة E-Class Saloon')">order now</button>
-    <button onclick="location.href='contact.html'">contact us</button>
-<hr>
-
-    <h2>Mercedes-AMG GT 63 4MATIC+ Coupé</h2>
-    <img src="/adly omar/HTML5 _ ADLY OMAR_files/1743990588056.jpg" width="50%">
-    <table border="1" cellpadding="8">
-      <tr><th>Specification</th><th>Details</th></tr>
-      <tr><td>Rated Output</td><td>585 hp</td></tr>
-      <tr><td>Torque</td><td>800 Nm</td></tr>
-      <tr><td>Acceleration (0–100 km/h)</td><td>3.2 seconds</td></tr>
-      <tr><td>Top Speed</td><td>315 km/h</td></tr>
-    </table>
-
-    <h3>Exterior of the Mercedes-AMG GT Coupé.</h3>
-    <p>The fascinating design of the Mercedes-AMG GT Coupé combines design clarity, sensual design language and sports car proportions in a brand-typical performance statement.</p>
-
-    <h3>Interior of the Mercedes-AMG GT Coupé.</h3>
-    <p>From the AMG Performance steering wheel to the digital operating and display concept with AMG-specific content to the AMG Performance seats.</p>
-
-    <button onclick="alert('طلب السيارة AMG GT Coupé')">order now</button>
-    <button onclick="location.href='contact.html'">contact us</button>
-<hr>
-
-    <h2>Mercedes-AMG G 63.</h2>
-    <img src="/adly omar/HTML5 _ ADLY OMAR_files/front-1-4-left-2131357282_930x620.jpg" width="50%">
-    <table border="1" cellpadding="8">
-      <tr><th>Specification</th><th>Details</th></tr>
-      <tr><td>Rated Output</td><td>585 hp</td></tr>
-      <tr><td>Torque</td><td>800 Nm</td></tr>
-      <tr><td>Acceleration (0–100 km/h)</td><td>3.2 seconds</td></tr>
-      <tr><td>Top Speed</td><td>315 km/h</td></tr>
-    </table>
-
-    <h3>Exterior of the new Mercedes-AMG G-Class.</h3>
-    <p>The new Mercedes-AMG G 63 embodies an aura of sheer power and sophistication.</p>
-
-    <h3>Interior of the new Mercedes-AMG G-Class.</h3>
-    <p>Inside the new Mercedes-AMG G 63, the spacious interior is tailored for the ultimate driving experience.</p>
-
-    <h3>Power, heritage, and unparalleled performance.</h3>
-    <p>The G 63 sports a new front bumper with prominent vertical slats near the air intakes, enhancing its dynamic style.</p>
-
-    <button onclick="alert('طلب السيارة G 63')">order now</button>
-    <button onclick="location.href='contact.html'">contact us</button>
-<hr>
-
-    <h2>Mercedes-AMG SL Roadster</h2>
-    <img src="/adly omar/HTML5 _ ADLY OMAR_files/983463cb-c4cb-4f5b-8787-309ddcfe4fe4.jpg" width="50%">
-    <table border="1" cellpadding="8">
-      <tr><th>Specification</th><th>Details</th></tr>
-      <tr><td>Rated Output</td><td>476 hp @ 5,500–6,500 rpm</td></tr>
-      <tr><td>Torque</td><td>700 Nm @ 2,250–4,500 rpm</td></tr>
-      <tr><td>Acceleration (0–100 km/h)</td><td>3.9 seconds</td></tr>
-      <tr><td>Top Speed</td><td>295 km/h</td></tr>
-    </table>
-
-    <h3>Interior of the Mercedes-AMG SL Roadster.</h3>
-    <p>The high-quality combination of the analogue world and state-of-the-art digital equipment is characteristic of the revolutionary interior experience.</p>
-
-    <h3>Affalterbach. Home of Driving Performance.</h3>
-    <p>We follow this claim to create automotive performance for the racetrack - and for the road.</p>
-
-    <button onclick="alert('طلب السيارة SL Roadster')">order now</button>
-    <button onclick="location.href='contact.html'">contact us</button>
-    <footer>
-      <div class="footer">
-        <div class="footer">
-            <div class="footer-container">
-    
-              <div class="logo2"><span class="V"style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
-    
-              <div class="bar">
-                <a class="home" href="#">Home</a>
-                <a class="cars" href="#cars">Cars</a>
-                <a class="about" href="#">About</a>
-                <a class="contact" href="#hero">Contact</a>
-            </div>
-            
-              <div class="social-media">
-                <div class="social-icons">
-                  <a href="#"><i class="fa-brands fa-facebook" ></i></a>
-                  <a href="#"><i class="fa-brands fa-instagram" ></i></a>
-                  <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                  <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-              </div>
-            </div>
-            <div class="footer-bottom">
-              <p class="copyright">© 2025 Vantoro, All rights reserved</p>
-            </div>
-        </div>
+  <!-- Hero Section -->
+  <section style="height: 70vh; position: relative; overflow: hidden; background: #000;">
+    <img src="HTML5%20_%20ADLY%20OMAR_files/1743990588056.jpg" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;" alt="Mercedes Hero">
+    <div style="position: absolute; bottom: 80px; left: 8%; color: #fff;">
+      <h1 style="font-size: clamp(40px, 8vw, 80px); font-weight: 400; letter-spacing: -2px;">The Best or Nothing.</h1>
+      <p style="margin-top: 20px; font-size: 18px; font-weight: 500;">Unparalleled luxury, timeless engineering.</p>
     </div>
-    </footer>
+  </section>
+
+  <!-- Collection Grid: 3 Models -->
+  <section class="section-padding">
+    <div style="margin-bottom: 60px; text-align: left;">
+      <h2 style="font-size: 32px; font-weight: 400; text-transform: uppercase; letter-spacing: 2px;">THE COLLECTION</h2>
+    </div>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px;">
+      <!-- Model 1: AMG GT 63 -->
+      <a href="models/amg-gt.html" style="text-decoration: none; color: inherit;">
+        <div style="position: relative; overflow: hidden;">
+          <img src="HTML5%20_%20ADLY%20OMAR_files/1743990588056.jpg" style="width: 100%; aspect-ratio: 16/9; object-fit: cover;" alt="AMG GT 63">
+          <div style="padding: 30px 0;">
+            <p style="font-size: 12px; color: #999; text-transform: uppercase; letter-spacing: 2px;">V8 Performance</p>
+            <h3 style="font-size: 28px; font-weight: 500; margin-top: 10px;">AMG GT 63</h3>
+            <p style="margin-top: 10px; color: #666;">Absolute dominance on the road.</p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Model 2: CLE Cabriolet -->
+      <a href="models/cle.html" style="text-decoration: none; color: inherit;">
+        <div style="position: relative; overflow: hidden;">
+          <img src="HTML5%20_%20ADLY%20OMAR_files/1740019363458.avif" style="width: 100%; aspect-ratio: 16/9; object-fit: cover;" alt="CLE Cabriolet">
+          <div style="padding: 30px 0;">
+            <p style="font-size: 12px; color: #999; text-transform: uppercase; letter-spacing: 2px;">Open-Air Luxury</p>
+            <h3 style="font-size: 28px; font-weight: 500; margin-top: 10px;">CLE Cabriolet</h3>
+            <p style="margin-top: 10px; color: #666;">Sophistication meet freedom.</p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Model 3: E-Class -->
+      <a href="models/e-class.html" style="text-decoration: none; color: inherit;">
+        <div style="position: relative; overflow: hidden;">
+          <img src="HTML5%20_%20ADLY%20OMAR_files/123.avif" style="width: 100%; aspect-ratio: 16/9; object-fit: cover;" alt="E-Class">
+          <div style="padding: 30px 0;">
+            <p style="font-size: 12px; color: #999; text-transform: uppercase; letter-spacing: 2px;">Executive Modernity</p>
+            <h3 style="font-size: 28px; font-weight: 500; margin-top: 10px;">E-Class Saloon</h3>
+            <p style="margin-top: 10px; color: #666;">Refined technology, unmatched elegance.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer style="background: #fff; padding: 100px 8% 50px; border-top: 1px solid #eee;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px;">
+      <div style="font-size: 24px; font-weight: 900; letter-spacing: 3px; transform: scaleY(0.7);">VANTORO</div>
+      <div style="display: flex; gap: 30px;">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+    <div style="font-size: 13px; color: #aaa; text-align: left;">
+      <p>&copy; 2025 Vantoro / Mercedes collection. All Rights Reserved.</p>
+    </div>
+  </footer>
 
 </body>
 </html>

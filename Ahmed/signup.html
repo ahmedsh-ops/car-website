@@ -1,93 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <title>Create Account</title>
-  <link rel="stylesheet" href="signup.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vantoro | Join us</title>
+  <link rel="stylesheet" href="../unified.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .auth-container {
+      max-width: 450px;
+      margin: 180px auto 100px;
+      padding: 60px;
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      text-align: center;
+    }
+    .auth-container h2 { font-size: 32px; font-weight: 500; margin-bottom: 20px; letter-spacing: -1px; }
+    .auth-container p { color: #666; margin-bottom: 40px; }
+    .auth-container input {
+      width: 100%;
+      padding: 16px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .auth-container button {
+      width: 100%;
+      padding: 16px;
+      background: #000;
+      color: #fff;
+      border: none;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-size: 12px;
+      transition: 0.3s;
+    }
+    .auth-container button:hover { opacity: 0.8; }
+    .auth-container .switch-auth { margin-top: 30px; font-size: 14px; color: #999; }
+    .auth-container .switch-auth a { color: #000; font-weight: 700; text-decoration: underline; }
+  </style>
 </head>
+<body style="background: #fafafa;">
 
-<body>
-
-  <nav>
-    <div class="logo"><span class="V"
-        style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO
+  <!-- Global Navbar -->
+  <nav id="vantoro-nav" class="scrolled">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
     </div>
-    <div class="nav-links">
-      <a class="home" href="index.html">Home</a>
-      <a class="cars" href="index.html">Cars</a>
-      <a class="about" href="#">About</a>
-      <a class="contact" href="#hero">Contact</a>
-    </div>
-    <div class="login-signup">
-      <a class="login-btn" href="login.html">LOG IN</a>
-      <a class="signup-btn" href="signup.html"> GET STARTED</a>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <i class="fa-solid fa-magnifying-glass"></i>
     </div>
   </nav>
 
-  <div class="container">
-    <div id="welcome" class="welcome">
-      <div class="logo"><span class="V"
-          style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO
-      </div>
-    </div>
-    <h2>Create Account</h2>
+  <div class="auth-container">
+    <h2>Initiate Membership.</h2>
+    <p>Join the world's most elite car collection.</p>
     <form>
-      <div class="form-group">
-        <label for="firstName">First Name</label>
-        <input type="text" id="firstName" placeholder="First Name">
-        <label for="lastName">Last Name</label>
-        <input type="text" id="lastName" placeholder="Last Name">
-        <label for="email">Email</label>
-        <input type="email" id="email" placeholder="your@email.com">
-        <label for="password">Password</label>
-        <input type="password" id="password" placeholder="Password">
-        <label for="confirmPassword">Confirm Password</label>
-        <input type="password" id="confirmPassword" placeholder="Confirm Password">
-      </div>
-
-      <div class="div">
-        <input class="checkbox" type="checkbox" id="agreeTerms">
-        <p class="terms">I agree to the terms and conditions</p>
-      </div>
-      <button type="submit" class="signup">create account</button>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Create Password" required>
+      <button type="submit">Join Vantoro</button>
     </form>
-    <p class="login-link">Already have an account? <a href="#">Log in</a></p>
-  </div>
-  <hr>
-  <div class="footer">
-    <div class="footer">
-      <div class="footer-container">
-
-        <div class="logo2"><span class="V"
-            style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO
-        </div>
-
-        <div class="bar">
-          <a class="home" href="#">Home</a>
-          <a class="cars" href="#cars">Cars</a>
-          <a class="about" href="#">About</a>
-          <a class="contact" href="#hero">Contact</a>
-        </div>
-
-        <div class="social-media">
-          <div class="social-icons">
-            <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#"><i class="fa-brands fa-youtube"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p class="copyright">© 2023 Vontoro-car, All rights reserved</p>
-      </div>
+    <div class="switch-auth">
+      Already a member? <a href="login.html">Sign In</a>
     </div>
   </div>
 
-  <script src="signup.js"></script>
+  <footer style="background: transparent; border: none; padding-top: 50px;">
+    <div style="text-align: center; font-size: 12px; color: #aaa;">
+      <p>&copy; 2025 Vantoro. All Rights Reserved.</p>
+    </div>
+  </footer>
 
 </body>
-
 </html>

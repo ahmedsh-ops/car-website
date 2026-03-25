@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vantoro | McLaren 750S</title>
+  <link rel="stylesheet" href="../../../unified.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body style="background: #fff;">
+
+  <!-- Global Side Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="side-drawer" id="sideDrawer">
+    <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+    <div class="drawer-header"><h3 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">VANTORO</h3></div>
+    <div class="drawer-category">
+      <h4>Navigation</h4>
+      <div class="drawer-links">
+        <a href="../../../Ahmed/index.html">Home <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../maclaren.html">McLaren Collection <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../../../Omar_shehata/About.html">About <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../../../Omar_shehata/Contact.html">Contact <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Vantoro Navbar -->
+  <nav id="vantoro-nav" class="scrolled">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
+    </div>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <a href="../maclaren.html" style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700;">Back to Collection</a>
+    </div>
+  </nav>
+
+  <!-- Metrics Hero Section -->
+  <section class="metrics-hero">
+    <div class="metrics-column">
+      <div class="metric-data">
+        <div class="value">V<span>8</span></div>
+        <div class="label">Cylinders for the twin-turbo engine. Lightweight engagement.</div>
+      </div>
+      <div class="metric-data">
+        <div class="value">750<span>HP</span></div>
+        <div class="label">Maximum power in HP for track-benchmarking performance.</div>
+      </div>
+      <div class="metric-data">
+        <div class="value">2.8<span>s</span></div>
+        <div class="label">Acceleration 0 - 100 km/h. Absolute engagement.</div>
+      </div>
+      <div class="metric-data">
+        <div class="value">332<span>km/h</span></div>
+        <div class="label">Top Speed for the ultimate supercar.</div>
+      </div>
+    </div>
+    <div class="metrics-image">
+      <img src="../mclarenimgs/750s/750s1.webp" alt="McLaren 750S Front" style="width: 130%;">
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="section-padding" style="background: #fafafa; border-top: 1px solid #eee;">
+    <div class="split-layout">
+      <div class="split-content" style="flex: 1;">
+        <h3 style="font-size: 11px; letter-spacing: 3px; color: #999; text-transform: uppercase; margin-bottom: 25px;">THE DNA</h3>
+        <h2 style="font-size: 48px; font-weight: 500; line-height: 1.1; margin-bottom: 30px;">Lightweight <br>Supremacy.</h2>
+        <p style="color: #666; margin-bottom: 40px; font-size: 18px;">The 750S is our lightest and most powerful series production supercar. Every element is refined for the driver.</p>
+        <button class="btn-premium" style="width: auto; padding: 18px 50px;">Private Inquiry</button>
+      </div>
+      <div class="split-image" style="flex: 1.2;">
+        <img src="../mclarenimgs/750s/750s1.webp" style="border-radius: 4px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">VANTORO</div>
+      <div class="socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+    <div style="border-top: 1px solid #eee; padding-top: 30px; font-size: 13px; color: #aaa; text-align: left;">
+      <p>&copy; 2025 Vantoro. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuTrigger = document.getElementById('menuTrigger');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
+
+    const toggleDrawer = () => {
+      sideDrawer.classList.toggle('active');
+      drawerOverlay.classList.toggle('active');
+    };
+
+    menuTrigger.addEventListener('click', toggleDrawer);
+    drawerClose.addEventListener('click', toggleDrawer);
+    drawerOverlay.addEventListener('click', toggleDrawer);
+  </script>
+
+</body>
+</html>

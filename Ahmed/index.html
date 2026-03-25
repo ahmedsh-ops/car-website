@@ -1,215 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
 
-</html>
-
 <head>
   <meta charset="UTF-8">
-  <title>Vantoro</title>
-  <link rel="website icon" href="/Omar_shehata/images/logo.png" type="png">
-  <link id="theme-style" rel="stylesheet" href="home1.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vantoro | The Art of Automotive Excellence</title>
+  <link rel="stylesheet" href="../unified.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 </head>
 
 <body>
-  <div id="loading" class="loading">
-    <h1 class="loading-text"><span class="v">V</span>ANTORO</h1>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">VANTORO</div>
   </div>
 
-  <div id="main-content">
-    <div class="my-section">
-      <nav>
-      <div class="logo"><span class="V"
-          style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO
+  <!-- Side Drawer (Vantoro Style) -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="side-drawer" id="sideDrawer">
+    <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+    <div class="drawer-header">
+      <h3 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">VANTORO</h3>
+    </div>
+    <div class="drawer-category">
+      <h4>Navigation</h4>
+      <div class="drawer-links">
+        <a href="index.html">Home <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="#cars">Heritage <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="#faq">FAQ <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Omar_shehata/About.html">About <i class="fa-solid fa-chevron-right"
+            style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Omar_shehata/Contact.html">Contact <i class="fa-solid fa-chevron-right"
+            style="opacity: 0.2; font-size: 14px;"></i></a>
       </div>
-      <div class="nav-links">
-        <a class="home" href="index.html">Home</a>
-        <a class="cars" href="index.html#cars">Cars</a>
-        <a class="about" href="#">About</a>
-        <a class="contact" href="#hero">Contact</a>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-auth">
+        <a class="btn-premium" href="login.html">Log In</a>
+        <a class="btn-premium" href="signup.html"
+          style="background: #fff; color: #000 !important; border: 1px solid #000;">Register</a>
       </div>
-      <div class="login-signup">
-        <a class="login-btn" href="login.html">LOG IN</a>
-        <a class="signup-btn" href="signup.html"> GET STARTED</a>
+    </div>
+  </div>
+
+  <!-- Global Vantoro Navbar -->
+  <nav id="vantoro-nav">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
+    </div>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <div class="nav-auth-desktop">
+        <a href="login.html">Log In</a>
+        <a href="signup.html" class="cta-porsche" style="padding: 10px 25px; font-size: 11px;">Register</a>
       </div>
-    </nav>
-      <div class="container">
-        <div class="search">
-          <div class="boxx">
-            <input type="text" placeholder="Search for cars..." class="search-bar" id="search-input" autocomplete="off">
-            <button> <i class="fa-solid fa-magnifying-glass"></i></button>
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-heart"></i>
+    </div>
+  </nav>
+
+  <!-- Video Hero Section -->
+  <section class="video-hero">
+    <video autoplay muted loop playsinline>
+      <source src="BMW.com - The international BMW Website.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+    <div class="hero-content">
+      <h1 class="text-reveal">Beyond Perfection.</h1>
+      <a href="#cars" class="cta-porsche">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- Section: Featured Masterpiece -->
+  <section class="section-padding" style="background: white;">
+    <div class="split-layout">
+      <div class="split-image" style="flex: 1.2;">
+        <img src="/Eng_Amr/960.avif" alt="Featured Car">
+      </div>
+      <div class="split-content" style="flex: 0.8;">
+        <h4 style="color: var(--accent-luxury); margin-bottom: 10px; font-weight: 700;">FEATURED MASTERPIECE</h4>
+        <h2>The Art of <br>McLaren Artura</h2>
+        <p style="color: var(--text-muted); margin-bottom: 30px;">Every curve, every line, every millimeter is designed
+          for precision. The Artura is the next chapter in our technical evolution, fusing a high-performance hybrid
+          powertrain with carbon-fiber architecture.</p>
+        <div style="display: flex; gap: 40px; margin-bottom: 40px;">
+          <div>
+            <p style="font-size: 11px; text-transform: uppercase; color: #999;">0-100</p>
+            <p style="font-size: 24px; font-weight: 800;">3.0s</p>
           </div>
-          <div class="re-box"></div>
+          <div>
+            <p style="font-size: 11px; text-transform: uppercase; color: #999;">TOP SPEED</p>
+            <p style="font-size: 24px; font-weight: 800;">330km/h</p>
+          </div>
+          <div>
+            <p style="font-size: 11px; text-transform: uppercase; color: #999;">WEIGHT</p>
+            <p style="font-size: 24px; font-weight: 800;">1498kg</p>
+          </div>
         </div>
-        <div class="welcome">
-          <div class="b">
-            <h2 class="A"> <span class="span">Vantoro cars</span> The Art of Automotive Excellence</h2>
-            <p class="P">
-              Welcome to Vantoro, where luxury meets performance.
-              Precision. Power. Prestige.
-              where we redefine the art of driving.
-              Experience the thrill of the open road with our meticulously crafted vehicles,
-              engineered to perfection.
-            </p>
-            <div class="login-signup2">
-              <a class="signup-btn" href="signup.html"> GET STARTED</a>
-              <a class="login-btn" href="login.html">LOG IN</a>
-            </div>
+        <a href="../Ali/mclaren/maclaren.html" class="btn-premium">Discover More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Design Philosophy -->
+  <section class="section-padding" style="background: #fcfcfc;">
+    <div class="split-layout reverse">
+      <div class="split-image">
+        <img src="http://127.0.0.1:5503/Ali/mclaren/mclarenimgs/720s/720s1.jpg" alt="Craftsmanship">
+      </div>
+      <div class="split-content">
+        <h2>Uncompromising <br>Craftsmanship</h2>
+        <p style="color: var(--text-muted); margin-bottom: 40px;">At Vantoro, we source only the most exceptional
+          vehicles that meet our rigorous standards for quality and provenance. Every car is a genuine artifact of its
+          time, verified by masters of engineering.</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+          <div style="padding: 30px; border: 1px solid #eee;">
+            <h3 style="font-size: 24px; margin-bottom: 10px;">Verified</h3>
+            <p style="font-size: 14px; opacity: 0.7;">200+ Point Inspection</p>
+          </div>
+          <div style="padding: 30px; border: 1px solid #eee;">
+            <h3 style="font-size: 24px; margin-bottom: 10px;">Insured</h3>
+            <p style="font-size: 14px; opacity: 0.7;">Fully Covered Global Transport</p>
           </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="box hidden">
-      <section class="hero" id="hero">
-        <div class="overlay">
-          <div class="content">
-            <h2>Experience the epitome of Vantoro<br />with our latest collection.</h2>
-            <a href="/Omar_shehata/Contact.html" class="btn">Speak to Our Team</a>
-          </div>
-        </div>
-      </section>
+  <!-- Section: Global Heritage -->
+  <section id="cars" class="section-padding">
+    <div style="margin-bottom: 80px; text-align: center;">
+      <h2 style="font-size: 48px; font-weight: 500;">Legendary Marques</h2>
+      <p style="color: var(--text-muted); font-size: 18px;">Curated from history. Delivered for the future.</p>
     </div>
 
-    <br>
-
-    <div>
-      <div class="h" id="cars">
-        <h1 class="h1">Vantoro-cars</h1>
-        <p class="p">All type of cars in this website </p>
-      </div>
-
-
-
-      <div class="types">
-        <div class="box hidden">
-          <div class="type">
-            <video src="original.mp4" loop autoplay muted></video>
-            <div class="text">
-              <h2>Mercedes-Benz</h2>
-              <p>
-                <span class="sp">Company Overview:</span>
-                <span class="sp">Full Name: Mercedes-Benz AG </span>
-                <span class="sp">Founded: 1926 (as Daimler-Benz AG)</span>
-                <span class="sp">Founder: Karl Benz and Gottlieb Daimler</span>
-                <span class="sp">Headquarters: Stuttgart, Germany </span>
-                <span class="sp">Currently Owned By: Daimler AG </span>
-              </p>
-              <a href="/adly omar/HTML5 _ ADLY OMAR.html">See more</a>
-            </div>
-          </div>
+    <div class="brand-grid">
+      <a href="../Eng_Amr/porsche_web.html" class="brand-card">
+        <img src="/Ahmed/assets/porsche.png" alt="Porsche">
+        <div class="brand-info">
+          <h3>Porsche</h3>
+          <p>The ultimate sports car heritage.</p>
         </div>
+      </a>
 
-        <div class="box hidden">
-          <div class="type">
-            <video src="BMW.com - The international BMW Website.mp4" loop autoplay muted class="video"></video>
-            <div class="text">
-              <h2>BMW</h2>
-              <p>
-                <span class="sp">Company Overview:</span>
-                <span class="sp">Full Name: Bayerische Motoren Werke AG</span>
-                <span class="sp">Founded: 1916</span>
-                <span class="sp"> Founder: Franz Josef Popp, Karl Rapp</span>
-                <span class="sp">Headquarters: Munich, Germany</span>
-                <span class="sp">Currently Owned By: Volkswagen Group </span>
-              </p>
-              <a href="/abderhman/home page-dark/home.html">See more</a>
-            </div>
-          </div>
+      <a href="../abderhman/home page-dark/home.html" class="brand-card">
+        <img src="/Ahmed/assets/bmw.png" alt="BMW">
+        <div class="brand-info">
+          <h3>BMW</h3>
+          <p>Performance and innovation in motion.</p>
         </div>
+      </a>
 
-        <div class="box hidden">
-          <div class="type">
-            <video src="Porsche-ezgif.com-gif-maker.mp4" loop autoplay muted class="video"></video>
-            <div class="text">
-              <h2>Porsche</h2>
-              <p>
-                <span class="sp">Company Overview:</span>
-                <span class="sp"> Full Name: Dr. Ing. h.c. F. Porsche AG</span>
-                <span class="sp"> Founded: 1931</span>
-                <span class="sp"> Founder: Ferdinand Porsche</span>
-                <span class="sp"> Headquarters: Stuttgart, Germany</span>
-                <span class="sp"> Currently Owned By: Volkswagen Group</span>
-              </p>
-              <a href="/Eng_Amr/porsche_web.html">See more</a>
-            </div>
-          </div>
+      <a href="../adly omar/HTML5 _ ADLY OMAR.html" class="brand-card">
+        <img src="/Ahmed/assets/mercedes.png" alt="Mercedes">
+        <div class="brand-info">
+          <h3>Mercedes-Benz</h3>
+          <p>Timeless luxury, reimagined.</p>
         </div>
+      </a>
 
-        <div class="box hidden">
-          <div class="type">
-            <video src="https://mclaren.scene7.com/is/content/mclaren/Overview_Page_Hero_Preview-0x720-3000k" loop
-              autoplay muted class="video"></video>
-            <div class="text">
-              <h2>MacLaren</h2>
-              <p>
-                <span class="sp">Company Overview:</span>
-                <span class="sp"> Full Name: McLaren Automotive Ltd. </span>
-                <span class="sp"> Founded: 1985 (as McLaren Cars), rebranded in 2010</span>
-                <span class="sp"> Founder: Ron Dennis</span>
-                <span class="sp"> Headquarters: Woking, Surrey, England</span>
-                <span class="sp"> Currently Owned By: McLaren Group</span>
-              </p>
-              <a href="/Ali/mclaren/maclaren.html">See more</a>
-            </div>
-          </div>
+      <a href="../Ali/mclaren/maclaren.html" class="brand-card">
+        <img src="/Ahmed/assets/hero.png" alt="McLaren">
+        <div class="brand-info">
+          <h3>McLaren</h3>
+          <p>Exotic performance without compromise.</p>
         </div>
-
-        <div class="box hidden">
-          <div class="type">
-            <video src="Lamborghini_2.mp4" loop autoplay muted class="video"></video>
-            <div class="text">
-              <h2>Lamborghini</h2>
-              <p>
-                <span class="sp">Company Overview:</span>
-                <span class="sp">Full Name: Automobili Lamborghini S.p.A.</span>
-                <span class="sp">Founded: 1963</span>
-                <span class="sp"> Founder: Ferruccio Lamborghini</span>
-                <span class="sp">Headquarters: Sant'Agata Bolognese, Italy</span>
-                <span class="sp"> Currently Owned By: Volkswagen Group (via Audi) </span>
-              </p>
-              <a href="/El-hassan/Lamborghini.html">See more</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-
-
-      <div class="footer">
-        <div class="footer">
-          <div class="footer-container">
-
-            <div class="logo2"><span class="V">V</span>ANTORO</div>
-
-            <div class="bar">
-              <a class="home" href="#">Home</a>
-              <a class="cars" href="#cars">Cars</a>
-              <a class="about" href="#">About</a>
-              <a class="contact" href="#hero">Contact</a>
-            </div>
-
-            <div class="social-media">
-              <div class="social-icons">
-                <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-              </div>
-            </div>
-          </div>
-          <div class="footer-bottom">
-            <p class="copyright">© 2025 Vantoro, All rights reserved</p>
-          </div>
-        </div>
-      </div>
-      <button onclick="toggleTheme()" class="theme"><i class="fa-solid fa-circle-half-stroke"></i></button>
-
+      </a>
     </div>
-    <script src="home.js"></script>
+  </section>
+
+  <!-- Section: Testimonials -->
+  <section class="section-padding" style="background: #fafafa;">
+    <div style="text-align: center; margin-bottom: 80px;">
+      <h2 style="font-size: 42px;">The Luxury Experience</h2>
+      <p style="color: var(--text-muted);">Voices from our inner circle.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+            class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>"Vantoro understands that a car is not just a machine, but a soul. Their service is truly beyond compare."
+        </p>
+        <h4>— Julian Thorne</h4>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+            class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>"Incredibly seamless acquisition. Highly recommended for any serious automotive connoisseur."</p>
+        <h4>— Elena Rodriguez</h4>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">VANTORO</div>
+      <div class="socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+    <div style="border-top: 1px solid #eee; padding-top: 30px; font-size: 13px; color: #aaa; text-align: left;">
+      <p>&copy; 2025 Vantoro. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('loading-screen');
+      loader.style.opacity = '0';
+      setTimeout(() => loader.style.visibility = 'hidden', 800);
+    });
+
+    const menuTrigger = document.getElementById('menuTrigger');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
+
+    const toggleDrawer = () => {
+      sideDrawer.classList.toggle('active');
+      drawerOverlay.classList.toggle('active');
+    };
+
+    menuTrigger.addEventListener('click', toggleDrawer);
+    drawerClose.addEventListener('click', toggleDrawer);
+    drawerOverlay.addEventListener('click', toggleDrawer);
+
+    const nav = document.getElementById('vantoro-nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+  </script>
 </body>
 
 </html>

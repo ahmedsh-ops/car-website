@@ -1,109 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8"/>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vantoro | Lamborghini Collection</title>
+  <link rel="stylesheet" href="../unified.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body style="background: #fff;">
 
-        <title>
-            lamborghini
-        </title>
-         <link href="Lamborghini.css" rel="stylesheet" type="text/css"> 
-    </head>
-    <body>
-        <header>
-          <nav>
-            <div class="logo"><span class="V" style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
-            <div class="nav-links">
-                <a class="home" href="/Ahmed/index.html">Home</a>
-                <a class="cars" href="/Ahmed/index.html#cars">Cars</a>
-                <a class="about" href="/Omar_shehata/About.html">About</a>
-                <a class="contact" href="/Omar_shehata/Contact.html">Contact</a>
-            </div>
-            <div class="login-signup">
-                <a class="login-btn" href="/Ahmed/login.html">LOG IN</a>
-                <a class="signup-btn" href="/Ahmed/signup.html"> GET STARTED</a>
-            </div>
-          </nav>
-        </header> 
-        <section class="cover">
-            <div class="content">
-                <h1>Lamborghini</h1>
-                <P>Explore Lamborghini Car's</P>
-            </div>
-        </section>
-                  <div class="container" >
-        <div class="card">
-            <span class="fuel-type">Gasoline</span>
-            <img src="EVO.jpg" alt="Lamborghini Huracan EVO"/>
-            <h2 class="font">Lamborghini <br class="font">Huracan EVO</h2>
-            <p class="price">price: $261,274</p>
-            <p class="note">High performance and excellent dynamics,powered by a V10 engine.</p>
-            <ul>
-                <li><strong>2.9 s</strong> 0 - 60 mph</li>
-                <li><strong> 631 hp</strong> Max engine power</li>
-                <li><strong> 202 mph</strong> Top track speed</li>
-            </ul>
-            <div class="buttons">
-                <button onclick="ordernow ('Huracan EVO')"> <a href="form page/form.html?car=Lamborghini Aventador SVJ&price=$361,274">Order Now</a> </button>
-            </div>
-        </div>
-        <div class="card">
-            <span class="fuel-type">Gasoline</span>
-            <img src="SVG.jpg" alt="Lamborghini Aventador SVJ"/>
-            <h2 class="font">Lamborghini<br class="font"> Aventador SVJ</h2>
-            <p class="price">price: $517,770</p>
-            <p class="note">The most powerful Aventador with advanced race-inspired technologies and a V12 engine.</p>
-            <ul>
-                <li><strong>2.8 s</strong> 0 - 60 mph</li>
-                <li><strong> 759 hp</strong> Max engine power</li>
-                <li><strong> 217 mph</strong>Top track speed </li>
-        
-            </ul>
-            <div class="buttons">
-                <button onclick="ordernow('Aventador SVJ')"> <a href="form page/form.html?car=Lamborghini%20Aventador SVJ&price=$517,770">Order Now</a></button>
-            </div>
-        </div>
-        <div class="card">
-            <span class="fuel-type">Gasoline</span>
-            <img src="URUS.jpg" alt="Lamborghini Urus"/>
-            <h2 class="font">Lamborghini <br class="font">Urus</h2>
-            <p class="price"> price: $230,000</p>
-            <p class="note"> Luxury SUV with high performance, combinig power, comfort and practicality.</p>
-            <ul>
-                <li><strong>3.5 s</strong> 0- 60 mph</li>
-                <li><strong>657 hp</strong> Max engine power</li>
-                <li><strong>190 mph </strong> Top track speed</li>
-        
-            </ul>
-            <div class="buttons">
-                <button onclick="ordernow('Urus')"><a href="form page/form.html?car=Lamborghini%20 Urus&price=$230,000">Order Now</a></button>
-            </div>
-        </div>
-        <div class="card">
-            <span class="fuel-type">Gasoline</span>
-            <img src="FKP.jpg" alt="Lamborghini Sian FKP 37"/>
-            <h2 class="font">Lamborghini <br class="font">Sian FKP 37</h2>
-            <p class="price"> price: $3,600,000</p>
-            <p class="note"> Lamborghini's first hybrid with futuristic design and V12 engine supported by electric power.</p>
-            <ul>
-                <li><strong>2.8 s</strong> 0 - 60 mph</li>
-                <li><strong> 819 hp</strong>Max engine power </li>
-                <li><strong>217 mph </strong> Top track speed</li>
-            </ul>
-            <div class="buttons">
-                <button onclick="ordernow('Sian FKP 37')"><a href="form page/form.html?car=Lamborghini%20 Sian FKP 37&price=$3,600,000">Order Now</a></button>
-            </div>
-        </div>
-       </div>
-       <footer class="site-footer">
-        <div class="footer-content">
-            <p>&copy;2025 Lamborghini | All rights reserved.</p>
-            <div class="footer-links">
-                <a href="#">facebook</a>
-                <a href="#">Instagram</a>
-                <a href="#">Contact Us</a>
-            </div>
-        </div>
-       </footer>
-       <script src="script.js"></script>
-    </body>
-</html>                                                                                                                                                                                                                                                  
+  <!-- Side Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="side-drawer" id="sideDrawer">
+    <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+    <div class="drawer-header"><h3 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">VANTORO</h3></div>
+    <div class="drawer-category">
+      <h4>Navigation</h4>
+      <div class="drawer-links">
+        <a href="../Ahmed/index.html">Home <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Ahmed/index.html#cars">Heritage <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Omar_shehata/About.html">About <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Omar_shehata/Contact.html">Contact <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-auth">
+        <a class="btn-premium" href="../Ahmed/login.html">Log In</a>
+        <a class="btn-premium" href="../Ahmed/signup.html" style="background: #fff; color: #000 !important; border: 1px solid #000;">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="porsche-nav" class="scrolled">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
+    </div>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <div class="nav-auth-desktop">
+        <a href="../Ahmed/login.html">Log In</a>
+        <a href="../Ahmed/signup.html" class="cta-porsche" style="padding: 10px 25px; font-size: 11px;">Register</a>
+      </div>
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-heart"></i>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section style="height: 80vh; overflow: hidden; position: relative;">
+    <img src="FKP.jpg" style="width: 100%; height: 100%; object-fit: cover;" alt="Lamborghini Hero">
+    <div style="position: absolute; bottom: 80px; left: 8%; color: white;">
+      <h1 style="font-size: 80px; font-weight: 500; letter-spacing: -2px; line-height: 1;">Aventador SVJ.</h1>
+      <p style="margin-top: 20px; font-size: 18px; font-weight: 500;">Absolute performance, aerodynamically redefined.</p>
+    </div>
+  </section>
+
+  <!-- Specifications Bar -->
+  <div class="specs-bar">
+    <div class="spec-item"><p class="label">Power</p><p class="value">770 CV</p></div>
+    <div class="spec-item"><p class="label">0-100 KM/H</p><p class="value">2.8S</p></div>
+    <div class="spec-item"><p class="label">Top Speed</p><p class="value">350 KM/H</p></div>
+    <div class="spec-item"><p class="label">Cylinders</p><p class="value">V12</p></div>
+  </div>
+
+  <!-- Content Section 1 -->
+  <section class="section-padding">
+    <div class="split-layout">
+      <div class="split-image" style="flex: 1.3;">
+        <img src="FKP.jpg" alt="Sián FKP 37 Content">
+      </div>
+      <div class="split-content" style="flex: 0.7;">
+        <h3 style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #999; margin-bottom: 20px;">VISION</h3>
+        <h2 style="font-size: 44px; line-height: 1.1; margin-bottom: 25px;">The Shape of <br>the Future.</h2>
+        <p style="color: #666; margin-bottom: 40px;">The Lamborghini Sián FKP 37 is the most powerful Lamborghini ever made, and it was the first to use new hybrid technologies, including the world-first use of a supercapacitor for hybridization.</p>
+        <a href="form page/form.html" class="btn-premium" style="background: #000; color: #fff;">Private Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content Section 2 -->
+  <section class="section-padding" style="background: #f7f7f7;">
+    <div class="split-layout reverse">
+      <div class="split-image">
+        <img src="URUS.jpg" style="width: 100%; border-radius: 4px;" alt="Urus SUV">
+      </div>
+      <div class="split-content">
+        <h3 style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #999; margin-bottom: 20px;">VERSATILITY</h3>
+        <h2 style="font-size: 44px; line-height: 1.1; margin-bottom: 25px;">Super SUV <br>Heritage.</h2>
+        <p style="color: #666; margin-bottom: 40px;">Lamborghini Urus is the first Super Sport Utility Vehicle in the world to merge the soul of a super sports car with the functionality of an SUV. A definitive statement of power and luxury on any terrain.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">VANTORO</div>
+      <div class="socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+    <div style="border-top: 1px solid #eee; padding-top: 30px; font-size: 13px; color: #aaa; text-align: left;">
+      <p>&copy; 2025 Vantoro / Lamborghini. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Handle Side Drawer
+    const menuTrigger = document.getElementById('menuTrigger');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
+
+    const toggleDrawer = () => {
+      sideDrawer.classList.toggle('active');
+      drawerOverlay.classList.toggle('active');
+    };
+
+    menuTrigger.addEventListener('click', toggleDrawer);
+    drawerClose.addEventListener('click', toggleDrawer);
+    drawerOverlay.addEventListener('click', toggleDrawer);
+  </script>
+</body>
+</html>

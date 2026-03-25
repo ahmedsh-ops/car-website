@@ -1,155 +1,200 @@
 <!DOCTYPE html>
-<html lang="en" >
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <link rel="stylesheet" href="Contact.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vantoro | Contact Us</title>
+  <link rel="stylesheet" href="../unified.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    .contact-hero {
+      padding: 180px 8% 60px;
+      background: #fdfdfd;
+      text-align: left;
+    }
+    .contact-hero h1 { font-size: 72px; font-weight: 500; letter-spacing: -2px; margin-bottom: 20px; }
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 120px;
+      max-width: 1400px;
+      margin: 80px 8% 120px;
+    }
+    .contact-form-wrapper {
+      background: #fff;
+      padding: 60px;
+      border: 1px solid #eee;
+      border-radius: 4px;
+    }
+    .contact-form-wrapper h3 { font-size: 24px; margin-bottom: 40px; font-weight: 500; }
+    label { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: #999; display: block; margin-bottom: 10px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 18px;
+      margin-bottom: 30px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 15px;
+    }
+    button[type="submit"] {
+      width: 100%;
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      border: none;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+    button[type="submit"]:hover { opacity: 0.8; }
+    .contact-info h2 { font-size: 32px; margin-bottom: 30px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; }
+    .contact-info p { color: #666; margin-bottom: 40px; line-height: 1.8; }
+    .info-box { margin-bottom: 40px; }
+    .info-box strong { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: #999; display: block; margin-bottom: 10px; }
+    .info-box p { font-size: 18px; color: #000; margin: 0; }
+
+    /* Responsive Tweaks */
+    @media (max-width: 968px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        margin-top: 50px;
+      }
+      .contact-hero h1 { font-size: 48px; }
+      .contact-form-wrapper { padding: 40px 30px; }
+    }
+    @media (max-width: 480px) {
+      .contact-hero h1 { font-size: 36px; }
+      .contact-hero { padding: 150px 8% 40px; }
+    }
+  </style>
 </head>
-<body>
-    <nav> 
-        <div class="logo"><span style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
-        <div class="nav-links">
-            <a class="home" href="/Ahmed/index.html">Home</a>
-            <a class="cars" href="#">Cars</a>
-            <a class="about" href="About.html">About</a>
-            <a class="contact" href="Contact.html">Contact</a>
-        </div>
-        <div class="login-signup">
-            <a class="login-btn" href="#">LOG IN</a>
-            <a class="signup-btn" href="#"> GET STARTED</a>
-        </div>
-    </nav>
-    <main>
-        <div class="container">
-            <section class="left-section">
-                <h1>Contact Vantoro Cars Sales</h1>
-                <div class="p">
-                    <i>
-                        We are always here to help. Please fill out the form and
-                        we'll get back to you soon. <br>
-                        We are here to assist you with any inquiries or support you may need. <br>
-                        Feel free to reach out to us through the form provided. <br>
-                        Our team will get back to you as soon as possible. <br>
-                        Thank you for choosing us! <br>
-                    </i>
-                </div> 
-                <div class="left-box">
-                    <h2>Top brands, trusted cars.
-                      <br>From the world’s most trusted car makers.
-                    </h2>
-                    <div class="car-logos">
-                      <a href="https://www.bmw.com" target="_blank">
-                        <img src="Imgs/bmw.png" alt="BMW">
-                      </a>
-                      <a href="https://www.lamborghini.com" target="_blank">
-                        <img src="Imgs/lamborghini.jpg" alt="Lamborghini">
-                      </a>
-                      <a href="https://www.porsche.com" target="_blank">
-                        <img src="Imgs/porsche.jpg" alt="Porsche">
-                      </a>
-                      <a href="https://cars.mclaren.com" target="_blank">
-                        <img src="Imgs/mclaren.png" alt="McLaren">
-                      </a>
-                    </div>
-                </div>                  
-            </section>
+<body style="background: #fff;">
 
-            <section class="contact-info"> 
-                <h1>Send us a Message</h1>
-                <br>          
-                <form action="#" method="post" class="contact-form">
+  <!-- Side Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="side-drawer" id="sideDrawer">
+    <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+    <div class="drawer-header"><h3 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">VANTORO</h3></div>
+    <div class="drawer-category">
+      <h4>Navigation</h4>
+      <div class="drawer-links">
+        <a href="../Ahmed/index.html">Home <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Ahmed/index.html#cars">Heritage <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="About.html">About <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="Contact.html">Contact <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-auth">
+        <a class="btn-premium" href="../Ahmed/login.html">Log In</a>
+        <a class="btn-premium" href="../Ahmed/signup.html" style="background: #fff; color: #000 !important; border: 1px solid #000;">Register</a>
+      </div>
+    </div>
+  </div>
 
-                    <label for="first-name">First Name</label>
-                    <input type="text" id="first-name" name="first-name" placeholder="Enter your first name" required>
-                    <br><br>
+  <!-- Global Vantoro Navbar -->
+  <nav id="vantoro-nav" class="scrolled">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
+    </div>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <div class="nav-auth-desktop">
+        <a href="../Ahmed/login.html">Log In</a>
+        <a href="../Ahmed/signup.html" class="cta-porsche" style="padding: 10px 25px; font-size: 11px;">Register</a>
+      </div>
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-heart"></i>
+    </div>
+  </nav>
 
-                    <label for="last-name">Last Name</label>
-                    <input type="text" id="last-name" name="last-name" placeholder="Enter your last name" required>
-                    <br><br>
+  <header class="contact-hero">
+    <h1>The Inner <br>Circle.</h1>
+    <p style="font-size: 18px; color: #666; max-width: 600px;">Direct communication with our specialist curators. Personal consultation for acquisitions and technical inquiries.</p>
+  </header>
 
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
-                    <br><br>
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2>Contact Details</h2>
+      <p>Whether you're looking to acquire your next performance masterpiece or need global logistical support, our team is standing by to assist with uncompromising precision.</p>
+      
+      <div class="info-box">
+        <strong>Digital Showroom</strong>
+        <p>support@vantoro.com</p>
+      </div>
+      
+      <div class="info-box">
+        <strong>Private Office</strong>
+        <p>+20 123 456 789</p>
+      </div>
+      
+      <div class="info-box">
+        <strong>Global Headquarters</strong>
+        <p>123 Vantoro St, New Cairo, Egypt</p>
+      </div>
+    </div>
 
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
-                    <br><br>
+    <div class="contact-form-wrapper">
+      <h3>Bespoke Inquiry</h3>
+      <form action="#">
+        <label>Identity</label>
+        <input type="text" placeholder="Full Name" required>
+        
+        <label>Communication</label>
+        <input type="email" placeholder="Email Address" required>
+        
+        <label>Inquiry Nature</label>
+        <select required>
+          <option value="">Select Option</option>
+          <option value="buy">Acquisition Inquery</option>
+          <option value="sell">Fleet Sales</option>
+          <option value="service">Technical Support</option>
+          <option value="other">Bespoke Request</option>
+        </select>
+        
+        <label>Brief</label>
+        <textarea rows="5" placeholder="How can our curators assist you?"></textarea>
+        
+        <button type="submit">Submit Request</button>
+      </form>
+    </div>
+  </div>
 
-                    <select id="subject" name="subject" required>
-                        <optgroup class="problem">
-                            <option>Please select your problem</option>
-                            <option value="buy">Buying a car</option>
-                            <option value="sell">Selling a car</option>
-                            <option value="maintenance">Car Maintenance</option>
-                            <option value="financing">Financing Inquiry</option>
-                            <option value="test-drive">Book a Test Drive</option>
-                            <option value="complaint">File a Complaint</option>
-                            <option value="other">Other</option>
-                        </optgroup>
-                    </select>
-                    <br><br>
-                    
-                    <label for="message">Message</label>
-                    <textarea name="message" id="message" placeholder="write your message here..."
-                     rows="5" cols="2" required></textarea>
-                    <br><br>
-    
-                    <label>
-                        <input type="checkbox" name="agree" required>
-                        I agree to the terms and conditions
-                    </label>
-                    <br>
-    
-                    <button type="submit">Submit</button>
-                    <br>
-                    <div class="disclaimer">
-                    By submitting, you agree to receive marketing communications from Vantoro Cars.<br>
-                    For more information about how we collect and process your personal data,<br>
-                    view our <a href="#">Privacy Policy</a>.
-                    </div>
-                </form>
-            </section>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">VANTORO</div>
+      <div class="socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+    <div style="border-top: 1px solid #eee; padding-top: 30px; font-size: 13px; color: #aaa; text-align: left;">
+      <p>&copy; 2025 Vantoro. All Rights Reserved.</p>
+    </div>
+  </footer>
 
-        </div>
-    </main>
-    <br>
+  <script>
+    const menuTrigger = document.getElementById('menuTrigger');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
 
-    <footer>
-        <div class="footer-info">
-            <h3>Contact Us</h3>
-            <p>Email: support@vantoro.com</p>
-            <p>Phone: +20 123 456 789</p>
-            <p>Address: 123 Vantoro St, Cairo, Egypt</p>
-            <p>Follow us on social media for the latest updates and offers!</p>
-        </div>
-    
-        <div class="footer-text">
-            <p>2025 our Car Company. All rights reserved.</p>
-            <br>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a> 
-            <a href="#">Contact Support</a>
-        </div>
-        <div class="social-section">
-            <p class="social-title">Follow us</p>
-            <div class="social-links">
-                <a href="https://facebook.com" target="_blank">
-                <img src="Imgs/facebook.jpg" alt="Facebook">
-                </a>
-                <a href="https://youtube.com" target="_blank">
-                    <img src="Imgs/youtube.jpg" alt="YouTube">
-                </a>
-                <a href="https://instagram.com" target="_blank">
-                    <img src="Imgs/instagram.jpg" alt="Instagram">
-                </a>
-                <a href="https://twitter.com" target="_blank">
-                    <img src="Imgs/twitter.jpg" alt="Twitter">
-                </a>
-            </div>
-        </div>
-    </footer>
-    <br>
-    
+    const toggleDrawer = () => {
+      sideDrawer.classList.toggle('active');
+      drawerOverlay.classList.toggle('active');
+    };
+
+    menuTrigger.addEventListener('click', toggleDrawer);
+    drawerClose.addEventListener('click', toggleDrawer);
+    drawerOverlay.addEventListener('click', toggleDrawer);
+  </script>
 </body>
 </html>

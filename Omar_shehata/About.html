@@ -3,86 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About</title>
-  <link rel="stylesheet" href="About.css">
+  <title>Vantoro | About Us</title>
+  <link rel="stylesheet" href="../unified.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    .about-hero {
+      background: #fdfdfd;
+      padding: 180px 8% 80px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    .about-hero h1 { font-size: 72px; font-weight: 500; letter-spacing: -2px; margin-bottom: 20px; }
+    .about-content {
+      max-width: 900px;
+      margin: 80px 8%;
+      line-height: 1.8;
+    }
+    .about-content section {
+      margin-bottom: 80px;
+    }
+    h2 { font-size: 32px; font-weight: 400; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 2px; }
+    ul { list-style: none; padding: 0; }
+    ul li { padding: 15px 0; border-bottom: 1px solid #f0f0f0; font-size: 18px; color: #444; }
+    ul li::before { content: "•"; color: #000; margin-right: 15px; font-weight: 800; }
+
+    /* Responsive Tweaks */
+    @media (max-width: 968px) {
+      .about-hero h1 { font-size: 48px; }
+      .about-content { margin-top: 50px; }
+    }
+  </style>
 </head>
-<body>
-    <nav> 
-        <div class="logo"><span style="color:white; font-size: 30px; padding: 5px; width: 100px; height: 50px; background-color: brown; border-radius: 25px;">V</span>ANTORO</div>
-        <div class="nav-links">
-            <a class="home" href="/Ahmed/index.html">Home</a>
-            <a class="cars" href="/Ahmed/index.html#car">Cars</a>
-            <a class="about" href="About.html">About</a>
-            <a class="contact" href="Contact.html">Contact</a>
-        </div>
-        <div class="login-signup">
-            <a class="login-btn" href="/Ahmed/login.html">LOG IN</a>
-            <a class="signup-btn" href="/Ahmed/signup.html">GET STARTED</a>
-        </div>
-    </nav>
+<body style="background: #fff;">
+
+  <!-- Side Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="side-drawer" id="sideDrawer">
+    <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+    <div class="drawer-header"><h3 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">VANTORO</h3></div>
+    <div class="drawer-category">
+      <h4>Navigation</h4>
+      <div class="drawer-links">
+        <a href="../Ahmed/index.html">Home <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../Ahmed/index.html#cars">Heritage <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="About.html">About <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="Contact.html">Contact <i class="fa-solid fa-chevron-right" style="opacity: 0.2; font-size: 14px;"></i></a>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-auth">
+        <a class="btn-premium" href="../Ahmed/login.html">Log In</a>
+        <a class="btn-premium" href="../Ahmed/signup.html" style="background: #fff; color: #000 !important; border: 1px solid #000;">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Vantoro Navbar -->
+  <nav id="vantoro-nav" class="scrolled">
+    <div class="menu-trigger" id="menuTrigger">
+      <i class="fa-solid fa-bars"></i>
+      <span>Menu</span>
+    </div>
+    <div class="logo">VANTORO</div>
+    <div class="right-nav">
+      <div class="nav-auth-desktop">
+        <a href="../Ahmed/login.html">Log In</a>
+        <a href="../Ahmed/signup.html" class="cta-porsche" style="padding: 10px 25px; font-size: 11px;">Register</a>
+      </div>
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-regular fa-heart"></i>
+    </div>
+  </nav>
+
   <header class="about-hero">
-    <h1>VANTORO Community</h1>
-    <p>We bring luxury and performance to the road.</p>
+    <h1>The Vantoro <br>Philosophy.</h1>
+    <p style="font-size: 18px; color: #666; max-width: 600px;">A community built for those who demand more than just transportation. We celebrate the intersection of engineering and art.</p>
   </header>
 
   <main class="about-content">
-
-    <section class="who-we-are">
+    <section>
       <h2>Who We Are</h2>
-      <p>VANTORO is a premium car company dedicated to offering high-performance and luxury vehicles to passionate drivers across the world.</p>
+      <p style="font-size: 20px; font-weight: 400; color: #333;">VANTORO is a high-end automotive sanctuary dedicated to showcasing the absolute pinnacle of human engineering. We curate the world's most sought-after marques—BMW, Mercedes, Porsche, McLaren, and Lamborghini—to provide a synchronized, elite experience for the true connoisseur.</p>
     </section>
 
-    <section class="our-mission">
-      <h2>Our Mission</h2>
-      <p>To deliver outstanding vehicles and an unforgettable experience to every customer.</p>
+    <section>
+      <h2>The Mission</h2>
+      <p style="font-size: 18px; color: #666;">Our mission is to redefine the digital interface of global luxury. We believe that the digital acquisition of a car should be as exhilarating as the drive itself. We strive for technological precision and visual excellence in everything we build.</p>
     </section>
 
-    <section class="why-choose-us">
-      <h2>Why Choose VANTORO?</h2>
+    <section>
+      <h2>The Vantoro Standard</h2>
       <ul>
-        <li>Top-tier luxury car brands</li>
-        <li>Exceptional customer service</li>
-        <li>Trusted by thousands worldwide</li>
-        <li>Flexible financing options</li>
+        <li>Curated selection of legendary marques</li>
+        <li>Bespoke digital showroom experiences</li>
+        <li>Unparalleled technical specification transparency</li>
+        <li>A global narrative of performance and speed</li>
       </ul>
     </section>
-
   </main>
 
-    <footer>
-        <div class="footer-info">
-            <h3>Contact Us</h3>
-            <p>Email: support@vantoro.com</p>
-            <p>Phone: +20 123 456 789</p>
-            <p>Address: 123 Vantoro St, Cairo, Egypt</p>
-            <p>Follow us on social media for the latest updates and offers!</p>
-        </div>
-    
-        <div class="footer-text">
-            <p>2025 our Car Company. All rights reserved.</p>
-            <br>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a> 
-            <a href="#">Contact Support</a>
-        </div>
-        <div class="social-section">
-            <p class="social-title">Follow us</p>
-            <div class="social-links">
-                <a href="https://facebook.com" target="_blank">
-                <img src="Imgs/facebook.jpg" alt="Facebook">
-                </a>
-                <a href="https://youtube.com" target="_blank">
-                    <img src="Imgs/youtube.jpg" alt="YouTube">
-                </a>
-                <a href="https://instagram.com" target="_blank">
-                    <img src="Imgs/instagram.jpg" alt="Instagram">
-                </a>
-                <a href="https://twitter.com" target="_blank">
-                    <img src="Imgs/twitter.jpg" alt="Twitter">
-                </a>
-            </div>
-        </div>
-    </footer>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">VANTORO</div>
+      <div class="socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+    <div style="border-top: 1px solid #eee; padding-top: 30px; font-size: 13px; color: #aaa; text-align: left;">
+      <p>&copy; 2025 Vantoro. All Rights Reserved.</p>
+    </div>
+  </footer>
 
+  <script>
+    const menuTrigger = document.getElementById('menuTrigger');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
+
+    const toggleDrawer = () => {
+      sideDrawer.classList.toggle('active');
+      drawerOverlay.classList.toggle('active');
+    };
+
+    menuTrigger.addEventListener('click', toggleDrawer);
+    drawerClose.addEventListener('click', toggleDrawer);
+    drawerOverlay.addEventListener('click', toggleDrawer);
+  </script>
 </body>
 </html>
