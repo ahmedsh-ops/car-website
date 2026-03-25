@@ -104,6 +104,12 @@ nav a {
   transform: scaleY(0.65);
 }
 
+@media (max-width: 1024px) {
+  .logo {
+    letter-spacing: 4px;
+  }
+}
+
 .right-nav {
   position: absolute;
   right: 5%;
@@ -240,13 +246,12 @@ nav a {
 /* Brand Grid */
 .brand-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(362px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(361px, 1fr));
   gap: 30px;
 }
 
 .brand-card {
   position: relative;
-
   height: 600px;
   overflow: hidden;
   background: var(--bg-accent);
