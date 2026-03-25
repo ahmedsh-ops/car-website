@@ -12,16 +12,40 @@
 
 <body style="background: #fff;">
 
+  <!-- Global Side Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="side-drawer" id="sideDrawer">
+    <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+    <div class="drawer-header">
+      <h3 style="font-size: 24px; font-weight: 800; margin-bottom: 20px;">VANTORO</h3>
+    </div>
+    <div class="drawer-category">
+      <h4>Navigation</h4>
+      <div class="drawer-links">
+        <a href="../../index.html">Home <i class="fa-solid fa-chevron-right"
+            style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../../index.html#cars">Heritage <i class="fa-solid fa-chevron-right"
+            style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../../Omar_shehata/About.html">About <i class="fa-solid fa-chevron-right"
+            style="opacity: 0.2; font-size: 14px;"></i></a>
+        <a href="../../Omar_shehata/Contact.html">Contact <i class="fa-solid fa-chevron-right"
+            style="opacity: 0.2; font-size: 14px;"></i></a>
+      </div>
+    </div>
+  </div>
+
   <!-- Global Vantoro Navbar -->
-  <nav id="vantoro-nav" class="scrolled">
+  <nav id="vantoro-nav">
     <div class="menu-trigger" id="menuTrigger">
       <i class="fa-solid fa-bars"></i>
       <span>Menu</span>
     </div>
     <div class="logo">VANTORO</div>
     <div class="right-nav">
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <i class="fa-regular fa-heart"></i>
+      <div class="nav-auth-desktop">
+        <a href="../../Ahmed/login.html">Log In</a>
+        <a href="../../Ahmed/signup.html" class="cta-porsche" style="padding: 10px 25px; font-size: 11px;">Register</a>
+      </div>
     </div>
   </nav>
 
@@ -53,7 +77,7 @@
           <div style="padding: 30px 0;">
             <p style="font-size: 12px; color: #999; text-transform: uppercase; letter-spacing: 2px;">M Power</p>
             <h3 style="font-size: 28px; font-weight: 500; margin-top: 10px;">BMW M5</h3>
-            <p style="margin-top: 10px; color: #666;">Absolute high-performance excellence.</p>
+            <p style="margin-top: 10px; color: #666;">Luxury performance sedan.</p>
           </div>
         </div>
       </a>
@@ -67,7 +91,7 @@
           <div style="padding: 30px 0;">
             <p style="font-size: 12px; color: #999; text-transform: uppercase; letter-spacing: 2px;">Luxury Electric</p>
             <h3 style="font-size: 28px; font-weight: 500; margin-top: 10px;">BMW i7</h3>
-            <p style="margin-top: 10px; color: #666;">The future of luxury mobility.</p>
+            <p style="margin-top: 10px; color: #666;">Future of luxury electric mobility.</p>
           </div>
         </div>
       </a>
@@ -89,18 +113,35 @@
     </div>
   </section>
 
-  <footer style="background: #fff; padding: 100px 8% 50px; border-top: 1px solid #eee;">
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 50px;">
-      <div style="font-size: 24px; font-weight: 900; letter-spacing: 3px; transform: scaleY(0.7);">VANTORO</div>
-      <div style="display: flex; gap: 30px;">
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">VANTORO</div>
+      <div class="socials">
+        <i class="fa-brands fa-facebook-f"></i>
         <i class="fa-brands fa-instagram"></i>
-        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
       </div>
     </div>
-    <div style="font-size: 13px; color: #aaa; text-align: left;">
+    <div style="border-top: 1px solid #eee; padding-top: 30px; font-size: 13px; color: #aaa; text-align: left;">
       <p>&copy; 2025 Vantoro / BMW collection. All Rights Reserved.</p>
     </div>
   </footer>
+
+  <script>
+    const menuTrigger = document.getElementById('menuTrigger');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
+
+    const toggleDrawer = () => {
+      sideDrawer.classList.toggle('active');
+      drawerOverlay.classList.toggle('active');
+    };
+
+    menuTrigger.addEventListener('click', toggleDrawer);
+    drawerClose.addEventListener('click', toggleDrawer);
+    drawerOverlay.addEventListener('click', toggleDrawer);
+  </script>
 
 </body>
 
