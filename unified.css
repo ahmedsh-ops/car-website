@@ -90,7 +90,7 @@ nav a {
   cursor: pointer;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 6px;
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 2px;
@@ -116,6 +116,10 @@ nav a {
   display: flex;
   gap: 25px;
   align-items: center;
+}
+
+.right-navl {
+  display: none;
 }
 
 .nav-auth-desktop {
@@ -608,6 +612,13 @@ footer {
 }
 
 @media (max-width: 1024px) {
+
+  .right-navl {
+    display: flex;
+
+    gap: 15px;
+  }
+
   .side-drawer {
     width: 100%;
     left: -100%;
